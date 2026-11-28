@@ -1,5 +1,132 @@
 [
   {
+    "id": "meshkah-identity",
+    "name": {
+      "ar": "مشكاة للتقنية · الهوية البصرية",
+      "en": "Meshkah Technology · Brand Identity"
+    },
+    "line": {
+      "ar": "عرض هوية بصرية متكامل لشركة «مشكاة للتقنية» المتخصصة في الخدمات السحابية وأمن المعلومات",
+      "en": "A complete identity presentation for Meshkah Technology, a cloud and cyber-security company"
+    },
+    "year": "2026",
+    "about": {
+      "ar": "عرض هوية بصرية متكامل لشركة «مشكاة للتقنية» المتخصصة في الخدمات السحابية وأمن المعلومات. الشعار الأصلي محفوظ كما هو، وبُني حوله نظام بصري مستوحى من معنى «المشكاة»: سحابة تحمي النور وتنشره. يشمل العرض بناء الشعار ونسخه، والألوان والخطوط، والعناصر الجرافيكية والأيقونات، وموقعاً عربياً ولوحة تحكم سحابية وتطبيق جوال، والسوشيال ميديا، والمطبوعات، والتطبيقات المكتبية والإعلانية.",
+      "en": "A complete identity presentation for Meshkah Technology, a cloud and cyber-security company. The original logo is kept as drawn, and a system is built around the meaning of the name — a niche that protects the light and spreads it. It covers logo construction and versions, colour and type, graphic language and icons, an Arabic website, a cloud console and mobile app, social media, stationery, office and outdoor applications."
+    },
+    "tags": [
+      "identity",
+      "logo",
+      "print",
+      "signage",
+      "merch"
+    ],
+    "cover": "assets/meshkah-identity/01_cover.webp",
+    "focus": "50% 50%",
+    "gallery": [
+      {
+        "src": "assets/meshkah-identity/01_cover.webp"
+      },
+      {
+        "src": "assets/meshkah-identity/02_about.webp"
+      },
+      {
+        "src": "assets/meshkah-identity/03_services.webp"
+      },
+      {
+        "src": "assets/meshkah-identity/04_logo.webp"
+      },
+      {
+        "src": "assets/meshkah-identity/05_construction.webp"
+      },
+      {
+        "src": "assets/meshkah-identity/06_versions.webp"
+      },
+      {
+        "src": "assets/meshkah-identity/07_symbol_digital.webp"
+      },
+      {
+        "src": "assets/meshkah-identity/08_colours.webp"
+      },
+      {
+        "src": "assets/meshkah-identity/09_typography.webp"
+      },
+      {
+        "src": "assets/meshkah-identity/10_graphic_language.webp"
+      },
+      {
+        "src": "assets/meshkah-identity/11_icons.webp"
+      },
+      {
+        "src": "assets/meshkah-identity/12_photography.webp"
+      },
+      {
+        "src": "assets/meshkah-identity/13_website.webp",
+        "half": true
+      },
+      {
+        "src": "assets/meshkah-identity/14_imac_website.webp",
+        "half": true
+      },
+      {
+        "src": "assets/meshkah-identity/15_console.webp",
+        "half": true
+      },
+      {
+        "src": "assets/meshkah-identity/16_imac_console.webp",
+        "half": true
+      },
+      {
+        "src": "assets/meshkah-identity/17_ui_kit.webp"
+      },
+      {
+        "src": "assets/meshkah-identity/18_mobile.webp",
+        "half": true
+      },
+      {
+        "src": "assets/meshkah-identity/19_iphones.webp",
+        "half": true
+      },
+      {
+        "src": "assets/meshkah-identity/20_social.webp"
+      },
+      {
+        "src": "assets/meshkah-identity/21_stationery_system.webp"
+      },
+      {
+        "src": "assets/meshkah-identity/22_stationery.webp"
+      },
+      {
+        "src": "assets/meshkah-identity/23_business_cards.webp",
+        "half": true
+      },
+      {
+        "src": "assets/meshkah-identity/24_notebook.webp",
+        "half": true
+      },
+      {
+        "src": "assets/meshkah-identity/25_badge_mug.webp"
+      },
+      {
+        "src": "assets/meshkah-identity/26_conference_room.webp",
+        "half": true
+      },
+      {
+        "src": "assets/meshkah-identity/27_reception.webp",
+        "half": true
+      },
+      {
+        "src": "assets/meshkah-identity/28_rollup.webp"
+      },
+      {
+        "src": "assets/meshkah-identity/29_billboard.webp"
+      },
+      {
+        "src": "assets/meshkah-identity/30_thanks.webp"
+      }
+    ]
+  },
+  {
     "id": "jadeed-identity",
     "name": {
       "ar": "جديد · الهوية البصرية",
