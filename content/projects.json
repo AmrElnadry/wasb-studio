@@ -1,5 +1,137 @@
 [
   {
+    "id": "dan-identity",
+    "name": {
+      "ar": "دان الرائدة · الهوية البصرية",
+      "en": "Dan Al-Raeda · Brand Identity"
+    },
+    "line": {
+      "ar": "تصميم الهوية البصرية المتكاملة لدان الرائدة للاستشارات الهندسية والإدارية",
+      "en": "Integrated brand identity for Dan Al-Raeda engineering & management office"
+    },
+    "year": "2026",
+    "about": {
+      "ar": "بناء هوية بصرية متكاملة لمكتب دان الرائدة للاستشارات الهندسية والإدارية بالرياض، انطلاقًا من رمز يجسّد فكرة «الفريق المتكامل» بخطوط متصلة تلتقي في شكل واحد. يجمع النظام البصري بين الكحلي العميق والذهبي، مع باترن مشتق من الرمز، وشبكة إنشاء دقيقة، ونظام خطوط عربي ولاتيني، وأيقونات وأسلوب تصوير بهوية سعودية. وتمتد الهوية إلى تطبيقات واقعية: الكروت والفولدر والملف التعريفي، والسوشيال ميديا والموقع، واللافتات والأعلام والبيلبورد وبنرات المواقع، وأسطول السيارات والزي والهدايا.",
+      "en": "An integrated brand identity for Dan Al-Raeda, an engineering and management consultancy in Riyadh, built around a symbol of continuous lines converging into one form to express an integrated team. The system pairs deep navy with gold, a pattern derived from the symbol, a precise construction grid, an Arabic and Latin type system, icons and a Saudi-rooted photography direction. It extends across real applications: business cards, folder and company profile, social media and website, signage, flags, billboard and site hoardings, fleet, uniform and gifts."
+    },
+    "tags": [
+      "identity",
+      "logo",
+      "signage",
+      "merch",
+      "print"
+    ],
+    "cover": "assets/dan-identity/01_cover.webp",
+    "focus": "50% 50%",
+    "gallery": [
+      {
+        "src": "assets/dan-identity/01_cover.webp"
+      },
+      {
+        "src": "assets/dan-identity/02_about.webp"
+      },
+      {
+        "src": "assets/dan-identity/03_values.webp"
+      },
+      {
+        "src": "assets/dan-identity/04_logo.webp"
+      },
+      {
+        "src": "assets/dan-identity/05_construction.webp"
+      },
+      {
+        "src": "assets/dan-identity/06_versions.webp"
+      },
+      {
+        "src": "assets/dan-identity/07_colours.webp"
+      },
+      {
+        "src": "assets/dan-identity/08_typography.webp"
+      },
+      {
+        "src": "assets/dan-identity/09_pattern.webp"
+      },
+      {
+        "src": "assets/dan-identity/10_icons_figures.webp"
+      },
+      {
+        "src": "assets/dan-identity/11_photography.webp"
+      },
+      {
+        "src": "assets/dan-identity/12_business_cards.webp"
+      },
+      {
+        "src": "assets/dan-identity/13_card_studio.webp",
+        "half": true
+      },
+      {
+        "src": "assets/dan-identity/14_card_emboss.webp",
+        "half": true
+      },
+      {
+        "src": "assets/dan-identity/15_folder_open.webp",
+        "half": true
+      },
+      {
+        "src": "assets/dan-identity/16_folder_closed.webp",
+        "half": true
+      },
+      {
+        "src": "assets/dan-identity/17_company_profile.webp"
+      },
+      {
+        "src": "assets/dan-identity/18_notebook.webp"
+      },
+      {
+        "src": "assets/dan-identity/19_social.webp"
+      },
+      {
+        "src": "assets/dan-identity/20_instagram.webp",
+        "half": true
+      },
+      {
+        "src": "assets/dan-identity/21_website.webp",
+        "half": true
+      },
+      {
+        "src": "assets/dan-identity/22_conference.webp"
+      },
+      {
+        "src": "assets/dan-identity/23_wall_sign.webp",
+        "half": true
+      },
+      {
+        "src": "assets/dan-identity/24_flags.webp",
+        "half": true
+      },
+      {
+        "src": "assets/dan-identity/25_billboard.webp"
+      },
+      {
+        "src": "assets/dan-identity/26_site_banners.webp"
+      },
+      {
+        "src": "assets/dan-identity/27_rollup.webp",
+        "half": true
+      },
+      {
+        "src": "assets/dan-identity/28_fleet.webp",
+        "half": true
+      },
+      {
+        "src": "assets/dan-identity/29_uniform.webp",
+        "half": true
+      },
+      {
+        "src": "assets/dan-identity/30_gifts.webp",
+        "half": true
+      },
+      {
+        "src": "assets/dan-identity/31_thanks.webp"
+      }
+    ]
+  },
+  {
     "id": "ula",
     "name": {
       "ar": "نادي العلا · Summer Camp",
