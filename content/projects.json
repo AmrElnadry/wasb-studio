@@ -1,5 +1,126 @@
 [
   {
+    "id": "jadeed-identity",
+    "name": {
+      "ar": "جديد · الهوية البصرية",
+      "en": "Jadeed · Brand Identity"
+    },
+    "line": {
+      "ar": "هوية بصرية متكاملة لمتجر «جديد» الإلكتروني لإكسسوارات التقنية",
+      "en": "A complete identity for Jadeed, an online tech-accessories store"
+    },
+    "year": "",
+    "about": {
+      "ar": "هوية بصرية متكاملة لمتجر «جديد» الإلكتروني لإكسسوارات التقنية: شعار ونظام الـ Tab والنقاط، ألوان وخطوط، باترن وأيقونات، واجهة المتجر ديسكتوب وموبايل، سوشيال ميديا، تغليف، بيلبورد، أسطول توصيل وزي موحّد.",
+      "en": "A complete identity for Jadeed, an online tech-accessories store: logo, the tab-and-dots system, colour and type, pattern and icons, a designed storefront for desktop and mobile, social media, packaging, billboard, delivery fleet and uniform."
+    },
+    "tags": [
+      "identity",
+      "logo",
+      "signage",
+      "merch",
+      "print"
+    ],
+    "cover": "assets/jadeed-identity/01_cover.webp",
+    "focus": "50% 50%",
+    "gallery": [
+      {
+        "src": "assets/jadeed-identity/01_cover.webp"
+      },
+      {
+        "src": "assets/jadeed-identity/02_about.webp"
+      },
+      {
+        "src": "assets/jadeed-identity/03_personality.webp"
+      },
+      {
+        "src": "assets/jadeed-identity/04_logo.webp"
+      },
+      {
+        "src": "assets/jadeed-identity/05_anatomy.webp"
+      },
+      {
+        "src": "assets/jadeed-identity/06_versions.webp"
+      },
+      {
+        "src": "assets/jadeed-identity/07_app_icon.webp"
+      },
+      {
+        "src": "assets/jadeed-identity/08_colours.webp"
+      },
+      {
+        "src": "assets/jadeed-identity/09_typography.webp"
+      },
+      {
+        "src": "assets/jadeed-identity/10_graphic_language.webp"
+      },
+      {
+        "src": "assets/jadeed-identity/11_icons.webp"
+      },
+      {
+        "src": "assets/jadeed-identity/12_photography.webp"
+      },
+      {
+        "src": "assets/jadeed-identity/13_web_home.webp"
+      },
+      {
+        "src": "assets/jadeed-identity/14_laptop_home.webp"
+      },
+      {
+        "src": "assets/jadeed-identity/15_web_pages.webp",
+        "half": true
+      },
+      {
+        "src": "assets/jadeed-identity/16_laptop_product.webp",
+        "half": true
+      },
+      {
+        "src": "assets/jadeed-identity/17_mobile.webp",
+        "half": true
+      },
+      {
+        "src": "assets/jadeed-identity/18_iphones.webp",
+        "half": true
+      },
+      {
+        "src": "assets/jadeed-identity/19_ui_kit.webp"
+      },
+      {
+        "src": "assets/jadeed-identity/20_social.webp"
+      },
+      {
+        "src": "assets/jadeed-identity/21_box.webp",
+        "half": true
+      },
+      {
+        "src": "assets/jadeed-identity/22_boxes.webp",
+        "half": true
+      },
+      {
+        "src": "assets/jadeed-identity/23_bags.webp",
+        "half": true
+      },
+      {
+        "src": "assets/jadeed-identity/24_business_cards.webp",
+        "half": true
+      },
+      {
+        "src": "assets/jadeed-identity/25_billboard.webp"
+      },
+      {
+        "src": "assets/jadeed-identity/26_fleet.webp",
+        "half": true
+      },
+      {
+        "src": "assets/jadeed-identity/27_uniform.webp",
+        "half": true
+      },
+      {
+        "src": "assets/jadeed-identity/28_thanks.webp"
+      }
+    ]
+  },
+  {
     "id": "dan-identity",
     "name": {
       "ar": "دان الرائدة · الهوية البصرية",
