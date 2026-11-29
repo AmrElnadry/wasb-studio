@@ -224,6 +224,7 @@ html[dir="rtl"] .tile__go svg { scale: -1 1; }
 
 /* home: images only, one even gap between them */
 .grid .tile { display: flex; flex-direction: column; overflow: visible; background: none; }
+.grid .tile[hidden] { display: none; }   /* the filters hide cards: this must win over the flex above */
 .grid .tile::after { display: none; }
 .grid .tile__img { position: relative; flex: 1; min-height: 0; overflow: hidden; border-radius: 10px; background: var(--tone, var(--bg-2)); isolation: isolate; }
 .grid .tile__img::after { content: ''; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px rgba(240, 240, 240, .06); pointer-events: none; }
