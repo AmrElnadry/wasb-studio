@@ -391,7 +391,12 @@
       const l = lead();
       if (l) name(l);
       else { const a = from && tileFor(from); if (a) name(a.querySelector('img')); }
-      e.viewTransition.ready.catch(() => {}); e.viewTransition.finished.then(clear, clear);
+      // over the hero this page has no bar to meet the last page's: that one leaves at once,
+      // instead of lingering (blurred and fading) over the hero
+      const t = document.getElementById('topbar'), html = document.documentElement;
+      const gone = () => html.classList.remove('vt-nobar');
+      if (t && getComputedStyle(t).viewTransitionName === 'none') html.classList.add('vt-nobar');
+      e.viewTransition.ready.catch(() => {}); e.viewTransition.finished.then(clear, clear).then(gone, gone);
     });
   })();
 
@@ -419,9 +424,11 @@
     };
     addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(sync); }, { passive: true });
     addEventListener('resize', sync);
-    addEventListener('pageshow', () => { on = true; last = scrollY; sync(); });
+    // arriving (or coming back) the bar takes its place without animating into it
+    const still = () => { bar.classList.add('is-still'); sync(); requestAnimationFrame(() => requestAnimationFrame(() => bar.classList.remove('is-still'))); };
+    addEventListener('pageshow', () => { on = true; last = scrollY; still(); });
     burger.addEventListener('click', () => requestAnimationFrame(sync));
-    sync();
+    still();
   })();
 
   /* ---------- approach: build the identity ---------- */

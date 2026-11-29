@@ -630,6 +630,10 @@ html.intro-on .pg__bar--home { visibility: hidden; }
 @view-transition { navigation: auto; }
 .pg__bar { view-transition-name: bar; }
 .pg__bar--home:not(.is-on), .pg__bar--home.is-bare { view-transition-name: none; }
+/* a bar with no partner on the other page leaves with the page instead of fading on top of the next one */
+::view-transition-old(bar):only-child, html.vt-nobar::view-transition-group(bar) { display: none; }
+::view-transition-new(bar):only-child { animation-duration: .2s; }
+.pg__bar--home.is-still, .pg__bar--home.is-still .pg__start { transition: none !important; }
 ::view-transition-group(*) { animation-duration: .6s; animation-timing-function: cubic-bezier(.22, .8, .24, 1); }
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .35s; }
 ::view-transition-image-pair(lead) { overflow: hidden; }
