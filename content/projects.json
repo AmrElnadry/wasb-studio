@@ -1,5 +1,129 @@
 [
   {
+    "id": "tegara-identity",
+    "name": {
+      "ar": "تجارة للمراكز التجارية · الهوية البصرية",
+      "en": "Tegara Commercial Centres · Brand Identity"
+    },
+    "line": {
+      "ar": "حيث تلتقي المدينة",
+      "en": "Where the city gathers."
+    },
+    "year": "2012",
+    "about": {
+      "ar": "عرض هوية بصرية متكامل لشركة «تجارة» المتخصصة في تطوير وإدارة المولات والمراكز التجارية. أُعيد رسم الشعار بدقة، وتحوّل شكلاه البرتقالي والأصفر إلى واجهتين تنفتحان على شارع واحد، ونوافذ تُطل منها صور المراكز. يشمل العرض بناء الشعار ونسخه، والألوان والخطوط، والعناصر الجرافيكية والأيقونات، وموقعاً وتطبيقاً للمراكز، ونظام اللافتات الإرشادية، والسوشيال ميديا، والمطبوعات، وأسوار المواقع والبيلبورد وشنط التسوّق.",
+      "en": "A complete identity presentation for Tegara, a developer and operator of shopping malls and commercial centres. The logo is redrawn precisely, and its orange and yellow planes become two facades opening onto one street — and windows framing the centres' photography. It covers logo construction and versions, colour and type, graphic language and icons, a website and mall app, a wayfinding system, social media, stationery, site hoarding, billboards and shopping bags."
+    },
+    "tags": [
+      "identity",
+      "logo",
+      "print",
+      "signage",
+      "merch"
+    ],
+    "cover": "assets/tegara-identity/01_cover.webp",
+    "focus": "50% 50%",
+    "gallery": [
+      {
+        "src": "assets/tegara-identity/01_cover.webp"
+      },
+      {
+        "src": "assets/tegara-identity/02_about.webp"
+      },
+      {
+        "src": "assets/tegara-identity/03_services.webp"
+      },
+      {
+        "src": "assets/tegara-identity/04_logo.webp"
+      },
+      {
+        "src": "assets/tegara-identity/05_construction.webp"
+      },
+      {
+        "src": "assets/tegara-identity/06_versions.webp"
+      },
+      {
+        "src": "assets/tegara-identity/07_symbol_digital.webp"
+      },
+      {
+        "src": "assets/tegara-identity/08_colours.webp"
+      },
+      {
+        "src": "assets/tegara-identity/09_typography.webp"
+      },
+      {
+        "src": "assets/tegara-identity/10_graphic_language.webp"
+      },
+      {
+        "src": "assets/tegara-identity/11_icons.webp"
+      },
+      {
+        "src": "assets/tegara-identity/12_photography.webp"
+      },
+      {
+        "src": "assets/tegara-identity/13_website.webp",
+        "half": true
+      },
+      {
+        "src": "assets/tegara-identity/14_macbook_home.webp",
+        "half": true
+      },
+      {
+        "src": "assets/tegara-identity/15_centre_page.webp",
+        "half": true
+      },
+      {
+        "src": "assets/tegara-identity/16_macbook_centre.webp",
+        "half": true
+      },
+      {
+        "src": "assets/tegara-identity/17_mobile.webp",
+        "half": true
+      },
+      {
+        "src": "assets/tegara-identity/18_iphones.webp",
+        "half": true
+      },
+      {
+        "src": "assets/tegara-identity/19_wayfinding.webp",
+        "half": true
+      },
+      {
+        "src": "assets/tegara-identity/20_directory_sign.webp",
+        "half": true
+      },
+      {
+        "src": "assets/tegara-identity/21_social.webp"
+      },
+      {
+        "src": "assets/tegara-identity/22_stationery_system.webp"
+      },
+      {
+        "src": "assets/tegara-identity/23_stationery.webp"
+      },
+      {
+        "src": "assets/tegara-identity/24_business_cards.webp"
+      },
+      {
+        "src": "assets/tegara-identity/25_site_hoarding.webp"
+      },
+      {
+        "src": "assets/tegara-identity/26_billboard.webp"
+      },
+      {
+        "src": "assets/tegara-identity/27_shopping_bag.webp",
+        "half": true
+      },
+      {
+        "src": "assets/tegara-identity/28_rollup.webp",
+        "half": true
+      },
+      {
+        "src": "assets/tegara-identity/29_thanks.webp"
+      }
+    ]
+  },
+  {
     "id": "meshkah-identity",
     "name": {
       "ar": "مشكاة للتقنية · الهوية البصرية",
