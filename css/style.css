@@ -600,10 +600,11 @@ html[lang="en"] .pg__back { text-transform: uppercase; letter-spacing: .06em; fo
 .pg__lang:hover { color: var(--red); }
 @media (max-width: 520px) { .pg__start:has(.pg__back) .pg__word { display: none; } }
 /* home: fixed over the page; over the hero only the language and the menu, with no backdrop */
-.pg__bar--home { position: fixed; inset-inline: 0; top: 0; translate: 0 -100%; transition: translate .5s var(--out), background-color .4s, box-shadow .4s, -webkit-backdrop-filter .4s, backdrop-filter .4s; }
+/* quick and even both ways; the dark fill switches with it instead of fading on its own clock */
+.pg__bar--home { position: fixed; inset-inline: 0; top: 0; translate: 0 -100%; transition: translate .28s var(--out), background-color .2s, box-shadow .2s; }
 .pg__bar--home.is-on { translate: 0 0; }
 .pg__bar--home.is-bare { background: transparent; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
-.pg__bar--home .pg__start { transition: opacity .4s; }
+.pg__bar--home .pg__start { transition: opacity .2s; }
 .pg__bar--home.is-bare .pg__start { opacity: 0; visibility: hidden; }
 html.intro-on .pg__bar--home { visibility: hidden; }
 

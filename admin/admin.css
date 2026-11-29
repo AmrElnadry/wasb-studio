@@ -81,6 +81,13 @@ h1, h2, h3, p { margin: 0; }
 
 /* layout */
 .view { padding: 28px 24px 120px; max-width: 1440px; margin: 0 auto; }
+/* works: identity, profile, websites */
+.kinds { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 24px; padding-bottom: 14px; border-bottom: 1px solid var(--rule); }
+.kinds button { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 18px; border-radius: 999px; border: 0; background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--rule); color: var(--mute); font-family: var(--display); font-size: 14.5px; font-weight: 500; cursor: pointer; transition: color .2s, background-color .2s, box-shadow .2s; }
+.kinds button:hover { color: var(--fg); }
+.kinds button.is-on { color: var(--fg); background: var(--bg-3); box-shadow: inset 0 0 0 1px var(--red); }
+.kinds button span { min-width: 22px; height: 22px; padding: 0 6px; border-radius: 999px; background: var(--bg); color: var(--mute); font-size: 12px; line-height: 22px; text-align: center; }
+.kinds button.is-on span { background: var(--red); color: #fff; }
 .split { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 28px; align-items: start; }
 .panel { background: var(--bg-2); border-radius: 16px; box-shadow: inset 0 0 0 1px var(--rule); padding: 22px; }
 .panel + .panel { margin-top: 18px; }

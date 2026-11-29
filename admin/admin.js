@@ -23,6 +23,26 @@
   const dirCache = new Map();
   let tab = 'projects', sel = 0, textQuery = '', textGroup = '';
 
+  /* ---------- works: three kinds, as on the site's works page ---------- */
+  // a project sits under every kind its services belong to; websites are their own list (content/sites.json)
+  const KINDS = [['identity', 'الهوية البصرية', ['identity', 'logo', 'merch', 'signage']], ['profile', 'البروفايل', ['profile']], ['website', 'المواقع', null]];
+  const inKind = (p, k) => k === 'other' ? !KINDS.some(([, , t]) => t && p.tags.some(x => t.includes(x))) : ((KINDS.find(x => x[0] === k) || [])[2] || []).some(x => p.tags.includes(x));
+  let kind = 'identity';
+  try { kind = sessionStorage.getItem('wasb-admin-kind') || 'identity'; } catch (e) {}
+  if (kind === 'website') tab = 'sites';
+  function kindsBar() {
+    const n = k => k === 'website' ? data.sites.length : data.projects.filter(p => inKind(p, k)).length;
+    const all = KINDS.map(([k, label]) => [k, label]);
+    if (n('other') || kind === 'other') all.push(['other', 'بدون تصنيف']);
+    return `<nav class="kinds" aria-label="أقسام الأعمال">${all.map(([k, label]) => `<button type="button" data-kind="${k}" class="${k === kind ? 'is-on' : ''}" aria-pressed="${k === kind}">${esc(label)}<span>${n(k)}</span></button>`).join('')}</nav>`;
+  }
+  function setKind(k) {
+    kind = k; try { sessionStorage.setItem('wasb-admin-kind', k); } catch (e) {}
+    tab = k === 'website' ? 'sites' : 'projects';
+    if (tab === 'projects' && !(data.projects[sel] && inKind(data.projects[sel], k))) sel = Math.max(0, data.projects.findIndex(p => inKind(p, k)));
+    render(); scrollTo({ top: 0 });
+  }
+
   /* ---------- storage ---------- */
   const store = {
     get() { try { return localStorage.getItem('wasb-admin') || sessionStorage.getItem('wasb-admin') || ''; } catch (e) { return ''; } },
@@ -250,30 +270,33 @@
   });
 
   /* ---------- tabs ---------- */
-  $('#tabs').addEventListener('click', e => { const b = e.target.closest('button[data-tab]'); if (b) { tab = b.dataset.tab; render(); } });
+  $('#tabs').addEventListener('click', e => { const b = e.target.closest('button[data-tab]'); if (!b) return; tab = b.dataset.tab === 'projects' && kind === 'website' ? 'sites' : b.dataset.tab; render(); });
+  $('#view').addEventListener('click', e => { const b = e.target.closest('button[data-kind]'); if (b && b.dataset.kind !== kind) setKind(b.dataset.kind); });
   function render() {
-    $$('#tabs button').forEach(b => b.classList.toggle('is-on', b.dataset.tab === tab));
+    $$('#tabs button').forEach(b => b.classList.toggle('is-on', b.dataset.tab === (tab === 'sites' ? 'projects' : tab)));
     ({ projects: renderProjects, sites: renderSites, contact: renderContact, texts: renderTexts })[tab]();
   }
 
   /* ---------- projects ---------- */
   function drawList() {
     const box = $('#plist'); if (!box) return;
-    box.innerHTML = data.projects.map((p, i) => `<div class="pitem${i === sel ? ' is-on' : ''}${p.featured === false ? ' is-hidden' : ''}" draggable="true" data-i="${i}">
+    // the selected project stays in the list while its services are being changed
+    box.innerHTML = data.projects.map((p, i) => !inKind(p, kind) && i !== sel ? '' : `<div class="pitem${i === sel ? ' is-on' : ''}${p.featured === false ? ' is-hidden' : ''}" draggable="true" data-i="${i}">
         <img src="${esc(imgUrl(p.cover))}" alt="" loading="lazy">
         <div><b>${esc(p.name.ar || p.name.en || 'مشروع جديد')}</b><small>${p.featured === false ? 'مخفي من الرئيسية · ' : ''}${esc(p.id)}</small></div>
         <span class="grip" title="اسحب لتغيير الترتيب" aria-hidden="true">⋮⋮</span>
       </div>`).join('');
   }
   function renderProjects() {
+    if (data.projects[sel] && !inKind(data.projects[sel], kind)) sel = data.projects.findIndex(q => inKind(q, kind));
     const p = data.projects[sel];
-    $('#view').innerHTML = `<div class="split">
+    $('#view').innerHTML = `${kindsBar()}<div class="split">
       <aside class="plist">
         <div class="page-head" style="margin:0"><h1>الأعمال</h1><button class="btn btn--sm" type="button" data-act="add-project">＋ مشروع</button></div>
         <p class="panel__note" style="margin:0">اسحب المشاريع لتغيير ترتيبها في الموقع.</p>
         <div class="plist__items" id="plist"></div>
       </aside>
-      <section id="editor">${p ? editor(p) : '<p class="empty">لا توجد مشاريع بعد.</p>'}</section>
+      <section id="editor">${p ? editor(p) : '<p class="empty">لا توجد مشاريع في هذا القسم بعد.</p>'}</section>
     </div>`;
     drawList();
   }
@@ -420,7 +443,7 @@
       if (act === 'add-project') {
         let n = data.projects.length + 1, id = 'project-' + n;
         while (data.projects.some(q => q.id === id)) id = 'project-' + (++n);
-        const q = { id, name: { ar: '', en: '' }, line: { ar: '', en: '' }, year: '', about: { ar: '', en: '' }, tags: [], cover: '', focus: '50% 50%', gallery: [] };
+        const q = { id, name: { ar: '', en: '' }, line: { ar: '', en: '' }, year: '', about: { ar: '', en: '' }, tags: kind === 'identity' || kind === 'profile' ? [kind] : [], cover: '', focus: '50% 50%', gallery: [] };
         data.projects.push(q); fresh.add(q); sel = data.projects.length - 1; renderProjects(); syncDirty();
         $('#editor [data-b]').focus();
         return;
@@ -582,13 +605,13 @@
 
   /* ---------- sites ---------- */
   function renderSites() {
-    $('#view').innerHTML = `<div class="page-head"><div><h1>المواقع</h1><p>تظهر كل المواقع في صفحة المواقع، والمواقع المميزة بـ ★ تظهر أيضاً في عرض المواقع بالرئيسية بهذا الترتيب.</p></div><button class="btn btn--sm" type="button" data-act="add-site">＋ موقع</button></div>
+    $('#view').innerHTML = `${kindsBar()}<div class="page-head"><div><h1>المواقع</h1><p>تظهر كل المواقع في صفحة الأعمال تحت «مواقع»، والمواقع المميزة بـ ★ تظهر أيضاً في الصفحة الرئيسية بهذا الترتيب.</p></div><button class="btn btn--sm" type="button" data-act="add-site">＋ موقع</button></div>
       <div class="sites">${data.sites.map((s, i) => `<div class="panel site${s.featured !== false ? ' is-star' : ''}" data-i="${i}">
         <div class="site__shot">${s.src ? `<img src="${esc(imgUrl(s.src))}" alt="" loading="lazy">` : ''}<button class="btn btn--sm" type="button" data-act="site-img">${s.src ? 'تغيير اللقطة' : 'اختيار لقطة'}</button></div>
         ${input('الاسم الظاهر', ['sites', i, 'label'], { ltr: true, ph: 'example.com' })}
         ${input('الرابط', ['sites', i, 'url'], { ltr: true, ph: 'https://' })}
         <div class="site__tools">
-          <button class="star" type="button" data-act="site-star" aria-pressed="${s.featured !== false}" title="الظهور في الرئيسية"><span aria-hidden="true">★</span>${s.featured !== false ? 'في الرئيسية' : 'صفحة المواقع فقط'}</button>
+          <button class="star" type="button" data-act="site-star" aria-pressed="${s.featured !== false}" title="الظهور في الرئيسية"><span aria-hidden="true">★</span>${s.featured !== false ? 'في الرئيسية' : 'صفحة الأعمال فقط'}</button>
           <button class="icon-btn" type="button" data-act="site-up" title="قبل" ${i === 0 ? 'disabled' : ''}>→</button>
           <button class="icon-btn" type="button" data-act="site-down" title="بعد" ${i === data.sites.length - 1 ? 'disabled' : ''}>←</button>
           <button class="icon-btn is-del" type="button" data-act="site-del" title="حذف">✕</button>

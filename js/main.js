@@ -397,21 +397,28 @@
   /* ---------- top bar: the same bar as every inner page ---------- */
   // over the hero only the language and the menu show (the hero is the logo); past it the full bar
   // steps aside while the reader scrolls down and comes back as soon as they scroll up
+  // Only the visitor's own scrolling moves it: a page restored mid-way, a jump to a section,
+  // or the phone's settling scroll leave it where it is (they made it show and hide by itself).
+  let autoScroll = false;   // set while settleScroll moves the page
   (function topBar() {
     const bar = $('#topbar'), hero = $('#hero');
-    let last = scrollY, raf = 0, on = true;
+    let last = scrollY, raf = 0, on = true, touched = 0;
+    const user = () => { touched = performance.now(); };
+    ['wheel', 'touchmove', 'keydown', 'pointerdown'].forEach(t => addEventListener(t, user, { passive: true }));
     const sync = () => {
       raf = 0;
-      const y = scrollY, past = y > hero.offsetHeight - bar.offsetHeight;
+      const y = scrollY, past = y > hero.offsetHeight - bar.offsetHeight, d = y - last;
+      const mine = !autoScroll && performance.now() - touched < 900;
       if (!past) on = true;
-      else if (y < last - 6) on = true;
-      else if (y > last + 6) on = false;
-      if (Math.abs(y - last) > 6 || !past) last = y;
+      else if (mine && d < -4) on = true;       // up a little: it comes back at once
+      else if (mine && d > 12) on = false;      // down a little more: it leaves
+      if (!past || !mine || Math.abs(d) > 4) last = y;
       bar.classList.toggle('is-bare', !past && !menuOpen());
       bar.classList.toggle('is-on', on || menuOpen());
     };
     addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(sync); }, { passive: true });
     addEventListener('resize', sync);
+    addEventListener('pageshow', () => { on = true; last = scrollY; sync(); });
     burger.addEventListener('click', () => requestAnimationFrame(sync));
     sync();
   })();
@@ -525,18 +532,18 @@
     let anim = 0, timer = 0, lastY = scrollY, dir = 1, busy = false, until = 0;
     const points = () => STOPS.map(([id, m]) => { const el = document.getElementById(id); return el ? Math.max(0, Math.round(el.getBoundingClientRect().top + scrollY - m)) : null; }).filter(v => v !== null);
     const ease = u => u < .5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2;
-    const stop = () => { if (!busy) return; cancelAnimationFrame(anim); busy = false; html.style.scrollBehavior = ''; };
+    const stop = () => { if (!busy) return; cancelAnimationFrame(anim); busy = false; autoScroll = false; html.style.scrollBehavior = ''; };
     function go(to) {
       stop();
       const from = scrollY, d = to - from;
       if (Math.abs(d) < 3) return;
       const dur = Math.min(1100, 650 + Math.abs(d) * .35), t0 = performance.now();
-      busy = true; html.style.scrollBehavior = 'auto';
+      busy = true; autoScroll = true; html.style.scrollBehavior = 'auto';
       const frame = now => {
         const u = Math.min(1, (now - t0) / dur);
         scrollTo(0, from + d * ease(u));
         if (u < 1) anim = requestAnimationFrame(frame);
-        else { busy = false; html.style.scrollBehavior = ''; lastY = scrollY; until = performance.now() + 250; }
+        else { busy = false; html.style.scrollBehavior = ''; lastY = scrollY; until = performance.now() + 250; requestAnimationFrame(() => { autoScroll = false; }); }
       };
       anim = requestAnimationFrame(frame);
     }
