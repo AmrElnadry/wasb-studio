@@ -1,5 +1,53 @@
 [
   {
+    "id": "dan-alraeda-profile",
+    "name": {
+      "ar": "دان الرائدة · ملف الشركة",
+      "en": "Dan AlRaeda · Company Profile"
+    },
+    "line": {
+      "ar": "تصميم الملف التعريفي لشركة دان الرائدة للخدمات الهندسية والإدارية",
+      "en": "Company profile design for Dan AlRaeda, engineering and management services"
+    },
+    "year": "2025",
+    "about": {
+      "ar": "تصميم ملف تعريفي باللغة العربية لشركة «دان الرائدة» للخدمات الهندسية والإدارية في المملكة العربية السعودية. يعرض الملف هوية الشركة ورؤيتها ورسالتها، وخدماتها من إدارة التقديم على المشاريع الحكومية إلى المكتب الفني وأعمال التصميم الكهروميكانيكي والتكييف، وشركاء النجاح وميثاق العمل، بأسلوب كحلي وذهبي يعكس الثقة والاحترافية.",
+      "en": "An Arabic company profile for Dan AlRaeda, an engineering and management services firm in Saudi Arabia. It presents the company's vision and mission, its services — from government tender management to technical office, MEP design and HVAC — its partners and its code of conduct, in a navy-and-gold layout built on trust and professionalism."
+    },
+    "tags": [
+      "profile",
+      "print"
+    ],
+    "cover": "assets/dan-alraeda-profile/02-closed-stack.webp",
+    "focus": "50% 50%",
+    "gallery": [
+      {
+        "src": "assets/dan-alraeda-profile/01-covers.webp"
+      },
+      {
+        "src": "assets/dan-alraeda-profile/02-closed-stack.webp"
+      },
+      {
+        "src": "assets/dan-alraeda-profile/03-spread-about.webp"
+      },
+      {
+        "src": "assets/dan-alraeda-profile/04-spread-partners.webp"
+      },
+      {
+        "src": "assets/dan-alraeda-profile/05-spread-about-cover.webp"
+      },
+      {
+        "src": "assets/dan-alraeda-profile/06-spread-technical-office.webp"
+      },
+      {
+        "src": "assets/dan-alraeda-profile/07-rolled-cover.webp"
+      },
+      {
+        "src": "assets/dan-alraeda-profile/08-page-turn.webp"
+      }
+    ]
+  },
+  {
     "id": "tegara-identity",
     "name": {
       "ar": "تجارة للمراكز التجارية · الهوية البصرية",
