@@ -211,18 +211,15 @@
   }
   function measure(text, el) { const keep = el.textContent; el.textContent = text; const w = el.getBoundingClientRect().width; el.textContent = keep; return w; }
 
-  /* ---------- works: a grid, each work in its own frame with its name underneath ---------- */
+  /* ---------- works: a grid of images, one even gap between them; the name is in the link's label ---------- */
   const grid = $('#grid');
   const tagLine = p => p.tags.map(k => L(TAGS[k])).join(' / ');
-  // the kind of work, in the words of the filters above the grid
-  const kindLine = p => ['identity', 'profile'].filter(f => p.tags.some(k => FILTERS[f].includes(k))).map(f => t('filter.' + f)).join(' · ');
-  // grey at rest; a card takes its colours while it crosses the middle of the screen (and on hover)
+  // half grey at rest, full colour on hover; screens without a mouse colour the card crossing the middle
   const lit = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('is-lit', e.isIntersecting)), { rootMargin: '-28% 0px -28% 0px' }) : null;
   function renderRows() {
     const seen = !!grid.querySelector('.tile[data-i]');   // the plain list written by scripts/seo.mjs does not count
     grid.innerHTML = PROJECTS.map((p, i) => `<a class="tile${seen ? ' in' : ''}" href="${workUrl(p.id)}" data-i="${i}" style="--i:${i % 3};${p.focus ? `--focus:${p.focus};` : ''}${p.tone ? `--tone:${p.tone}` : ''}" aria-label="${esc(L(p.name))}: ${esc(t('plate.open'))}">
         <span class="tile__img"><img src="${p.cover}" alt="${esc(L(p.line))}" loading="lazy" decoding="async"><span class="tile__go" aria-hidden="true">${arrow}</span></span>
-        <span class="tile__cap"><span class="tile__name">${esc(L(p.name))}</span><span class="tile__tags">${esc(kindLine(p))}</span></span>
       </a>`).join('');
     if (!seen) $$('.tile', grid).forEach(watch);
     if (lit) { lit.disconnect(); $$('.tile', grid).forEach(el => lit.observe(el)); }
