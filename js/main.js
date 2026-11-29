@@ -391,12 +391,7 @@
       const l = lead();
       if (l) name(l);
       else { const a = from && tileFor(from); if (a) name(a.querySelector('img')); }
-      // over the hero this page has no bar to meet the last page's: that one leaves at once,
-      // instead of lingering (blurred and fading) over the hero
-      const t = document.getElementById('topbar'), html = document.documentElement;
-      const gone = () => html.classList.remove('vt-nobar');
-      if (t && getComputedStyle(t).viewTransitionName === 'none') html.classList.add('vt-nobar');
-      e.viewTransition.ready.catch(() => {}); e.viewTransition.finished.then(clear, clear).then(gone, gone);
+      e.viewTransition.ready.catch(() => {}); e.viewTransition.finished.then(clear, clear);
     });
   })();
 

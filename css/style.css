@@ -502,7 +502,7 @@ html[lang="en"] .case__title { line-height: .98; letter-spacing: -.04em; }
 @media (prefers-reduced-motion: reduce) { .js .tile:not(.in) img { opacity: 1; scale: 1; } }
 
 /* ---------- project pages (/work/<id>/) ---------- */
-.pg__bar { position: sticky; top: 0; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 72px; padding-inline: var(--gutter); background: rgba(14, 14, 14, .86); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); box-shadow: 0 1px 0 var(--rule); }
+.pg__bar { position: sticky; top: 0; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 72px; padding-inline: var(--gutter); background: var(--bg); box-shadow: 0 1px 0 var(--rule); }   /* solid: see-through glass let the images below show through as a blur */
 .pg__home { display: flex; align-items: center; gap: 12px; color: var(--fg); }
 .pg__sym { width: 24px; height: auto; color: var(--red); }
 .pg__word { height: 20px; width: auto; }
@@ -629,11 +629,15 @@ html.intro-on .pg__bar--home { visibility: hidden; }
 
 /* ---------- moving between pages: the bar stays, the card's image grows into the project's first image ---------- */
 @view-transition { navigation: auto; }
+/* The bar stays put while the page under it changes: it is solid (no glass to blur what passes
+   under it), and it switches at once, with no fade where two bars' words would overlap.
+   Over the hero the home bar has no bar, so the last page's bar goes at once too. */
 .pg__bar { view-transition-name: bar; }
 .pg__bar--home:not(.is-on), .pg__bar--home.is-bare { view-transition-name: none; }
+::view-transition-group(bar) { animation: none; }
+::view-transition-old(bar) { display: none; }
+::view-transition-new(bar) { animation: none; }
 /* a bar with no partner on the other page leaves with the page instead of fading on top of the next one */
-::view-transition-old(bar):only-child, html.vt-nobar::view-transition-group(bar) { display: none; }
-::view-transition-new(bar):only-child { animation-duration: .2s; }
 .pg__bar--home.is-still, .pg__bar--home.is-still .pg__start { transition: none !important; }
 ::view-transition-group(*) { animation-duration: .6s; animation-timing-function: cubic-bezier(.22, .8, .24, 1); }
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .35s; }
