@@ -143,6 +143,8 @@ html[lang="en"] .hero__slogan { font-weight: 700; line-height: 1.15; letter-spac
 .sl__l { display: block; color: #8A8A8A; }   /* a solid grey: a see-through one shows seams where the Arabic letters join */
 .sl__big { color: var(--fg); font-size: 1.4em; line-height: 1.4; white-space: nowrap; }
 html[lang="en"] .sl__big { font-size: 1.3em; line-height: 1.1; }
+html[lang="ar"] .sl__l { line-height: 1.75; }        /* Arabic rows need more room: hamza and dots reach above and below */
+html[lang="ar"] .sl__big { line-height: 1.6; }
 .hero__pitch:has(.sl__l) { animation: none; }
 .sl__l { animation: fade .9s var(--out) 1.25s both; }
 .sl__l + .sl__l { animation-delay: 1.4s; }
