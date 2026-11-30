@@ -137,10 +137,10 @@ html[dir="ltr"] .trio__spin { rotate: 90deg; }
 .blue:hover, .blue:focus-visible { color: var(--red); }
 .blue:hover svg { translate: 3px -3px; }
 .hero__pitch { position: absolute; inset-inline-end: var(--gutter); top: var(--gutter); height: var(--band); width: calc(32.5% - 2 * var(--gutter)); z-index: 2; display: flex; flex-direction: column; justify-content: center; padding-block: 0; }
-.hero__slogan { font-family: var(--display); font-weight: 800; font-size: clamp(1.35rem, 2.15vw, 2.2rem); line-height: 1.45; text-wrap: balance; }
+.hero__slogan { font-family: var(--display); font-weight: 800; font-size: clamp(.81rem, 1.29vw, 1.32rem); line-height: 1.45; text-wrap: balance; }
 html[lang="en"] .hero__slogan { font-weight: 700; line-height: 1.15; letter-spacing: -.02em; }
 /* three rows: the outer two in grey, the middle one white and a step larger; they come in one after another, once */
-.sl__l { display: block; color: rgba(240, 240, 240, .55); }
+.sl__l { display: block; color: #8A8A8A; }   /* a solid grey: a see-through one shows seams where the Arabic letters join */
 .sl__big { color: var(--fg); font-size: 1.4em; line-height: 1.4; white-space: nowrap; }
 html[lang="en"] .sl__big { font-size: 1.3em; line-height: 1.1; }
 .hero__pitch:has(.sl__l) { animation: none; }
@@ -450,7 +450,7 @@ html[lang="en"] .case__title { line-height: .98; letter-spacing: -.04em; }
   html[lang="ar"] .trio { line-height: 1.5; }
   .hero__word { order: 2; width: 100%; margin-top: calc((100vw - 2 * var(--gutter)) * var(--wr) * var(--ov) * -1); z-index: 3; }
   .hero__pitch { order: 3; margin-top: clamp(18px, 3svh, 28px); align-items: center; text-align: center; }
-  .hero__slogan { font-size: clamp(1.3rem, 6.2vw, 1.65rem); }
+  .hero__slogan { font-size: clamp(.78rem, 3.72vw, .99rem); }
   .hero__bar { display: none; order: 4; margin-top: clamp(16px, 3svh, 26px); flex-direction: column; justify-content: center; align-items: center; gap: 0; text-align: center; }
   .hero__id { justify-items: center; }
   .hero__by, .hero__year, html[lang="en"] .hero__id > span, html[lang="en"] .hero__year { font-size: .74rem; line-height: 1.6; color: rgba(240, 240, 240, .42); }
