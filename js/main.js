@@ -39,6 +39,7 @@
     html.lang = lang; html.dir = lang === 'ar' ? 'rtl' : 'ltr';
     document.title = lang === 'ar' ? 'وثب استوديو | تصميم شعار وهوية بصرية، مواقع إلكترونية وبروفايل شركات في السعودية' : 'WASB Studio | Logo and brand identity design, websites and company profiles in Saudi Arabia';
     $$('[data-i18n]').forEach(el => {
+      if (el.hasAttribute('data-lines')) { lines(el, t(el.dataset.i18n)); return; }
       el.textContent = t(el.dataset.i18n);
       if (el.hasAttribute('data-split')) { split(el); if (!first) el.classList.add('in'); }
     });
@@ -104,6 +105,35 @@
     }
     return slots;
   }
+  // the slogan: one row per line of the text, the middle row large, each word its own span
+  function lines(el, text) {
+    const rows = String(text).split('\n').map(r => r.trim()).filter(Boolean);
+    const big = rows.length >= 3 ? 1 : -1;
+    el.innerHTML = rows.map((r, i) => `<span class="sl__l${i === big ? ' sl__big' : ''}">${r.split(/\s+/).map(w => `<span class="sl__w">${esc(w)}</span>`).join(' ')}</span>`).join(' ');
+    if (window.WASB_SLOGAN) window.WASB_SLOGAN();
+  }
+  // a light passes over the slogan word by word, then the whole of it lights, and again
+  (function sloganLight() {
+    const el = $('#slogan'); if (!el) return;
+    let k = -1, timer = 0, seen = true;
+    const words = () => $$('.sl__w', el);
+    const show = () => { const w = words(), all = k >= w.length; w.forEach((x, i) => x.classList.toggle('is-on', all || i === k)); };
+    const tick = () => {
+      clearTimeout(timer);
+      if (reduce.matches) { el.classList.remove('is-run'); return; }
+      if (html.classList.contains('intro-on') || document.hidden || !seen) { timer = setTimeout(tick, 400); return; }
+      el.classList.add('is-run');
+      const n = words().length;
+      k = k >= n ? 0 : k + 1;
+      show();
+      timer = setTimeout(tick, k >= n ? 2400 : k === n - 1 ? 900 : 650);
+    };
+    window.WASB_SLOGAN = () => { k = -1; show(); };
+    new IntersectionObserver(es => { seen = es[0].isIntersecting; }).observe(el);
+    reduce.addEventListener?.('change', tick);
+    timer = setTimeout(tick, 1900);
+  })();
+
   // desktop: the slogan sits level with the three services (their middles on one line)
   function alignHero() {
     const pitch = $('.hero__pitch'), trio = $('#trio'), hero = $('#hero');

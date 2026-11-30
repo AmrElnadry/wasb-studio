@@ -673,10 +673,10 @@
     let last = '';
     $('#tlist').innerHTML = keys.map(k => {
       const g = groupOf(k), head = q && g !== last ? `<h3>${esc(g)}</h3>` : ''; last = g;
-      const long = String(data.texts.ar[k]).length > 60;
+      const long = String(data.texts.ar[k]).length > 60, rows = Math.max(long ? 3 : 1, String(data.texts.ar[k]).split('\n').length);
       return head + `<div class="trow"><code>${esc(k)}</code>
-        <label class="field"><textarea ${bind(['texts', 'ar', k])} rows="${long ? 3 : 1}" aria-label="${esc(k)} عربي">${esc(data.texts.ar[k])}</textarea></label>
-        <label class="field"><textarea ${bind(['texts', 'en', k])} rows="${long ? 3 : 1}" dir="ltr" aria-label="${esc(k)} English">${esc(data.texts.en[k] || '')}</textarea></label></div>`;
+        <label class="field"><textarea ${bind(['texts', 'ar', k])} rows="${rows}" aria-label="${esc(k)} عربي">${esc(data.texts.ar[k])}</textarea></label>
+        <label class="field"><textarea ${bind(['texts', 'en', k])} rows="${rows}" dir="ltr" aria-label="${esc(k)} English">${esc(data.texts.en[k] || '')}</textarea></label></div>`;
     }).join('') || '<p class="empty">لا توجد نتائج.</p>';
   }
 

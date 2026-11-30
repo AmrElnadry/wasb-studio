@@ -160,12 +160,16 @@ const nameHtml = s => esc(s).replace(/ · /g, '&nbsp;· ');
 // the project page's big title: the client on one line, the kind of work under it, in grey and with no dot
 const titleHtml = s => { const i = s.indexOf(' · '); return i < 0 ? esc(s) : `${esc(s.slice(0, i))} <span class="phead__kind">${esc(s.slice(i + 3))}</span>`; };
 const tilesFor = l => HOME.map(p => `<a class="tile" href="${workPath(p.id, l)}"><span class="tile__img"><img src="${abs(p.cover)}" alt="${esc(L(p.line, l))}" loading="lazy"></span><span class="tile__cap"><span class="tile__name">${nameHtml(L(p.name, l))}</span><span class="tile__tags">${esc(tags(p, l))}</span></span></a>`).join('');
+// the hero slogan: one row per line of the text, the middle row large, each word its own span (main.js does the same)
+const sloganFor = l => { const rows = String(t('hero.slogan', l)).split('\n').map(r => r.trim()).filter(Boolean); const big = rows.length >= 3 ? 1 : -1; return rows.map((r, i) => `<span class="sl__l${i === big ? ' sl__big' : ''}">${r.split(/\s+/).map(w => `<span class="sl__w">${esc(w)}</span>`).join(' ')}</span>`).join(' '); };
+const putSlogan = (h, l) => h.replace(/(<p class="hero__slogan"[^>]*>)[\s\S]*?(<\/p>)/, (m, o, c) => o + sloganFor(l) + c);
 const sitesList = `<ul>${S.map(s => `<li><a href="${esc(s.url)}">${esc(s.label)}</a></li>`).join('')}</ul>`;
 
 let ar = readFileSync(root + 'index.html', 'utf8');
 ar = put(ar, 'ld', ldTag({ '@context': 'https://schema.org', '@graph': [org, website, works] }));
 ar = put(ar, 'works', tilesFor('ar'));
 ar = put(ar, 'sites', sitesList);
+ar = putSlogan(ar, 'ar');
 ar = stamp(ar);
 writeFileSync(root + 'index.html', ar);
 
@@ -189,6 +193,7 @@ en = en.replace(/(<([a-z0-9]+)\b[^>]*\sdata-i18n="([^"]+)"[^>]*>)([^<]*)(<\/\2>)
 en = en.replace(/(\sdata-i18n-label="([^"]+)"\s+aria-label=")[^"]*"/g, (m, a, key) => a + esc(t(key, 'en')) + '"');
 en = en.replace('id="langToggle" aria-label="Switch to English">EN<', 'id="langToggle" aria-label="التبديل إلى العربية">عربي<');
 en = put(en, 'works', tilesFor('en'));
+en = putSlogan(en, 'en');
 write('en/index.html', en);
 
 // ---------- share images: each project's cover as a 1200x630 JPEG, cropped around its focus point ----------
