@@ -194,7 +194,7 @@
       "merch"
     ],
     "cover": "assets/meshkah-identity/05_construction.webp",
-    "focus": "50% 50%",
+    "focus": "51% 52%",
     "gallery": [
       {
         "src": "assets/meshkah-identity/01_cover.webp"
@@ -321,7 +321,7 @@
       "print"
     ],
     "cover": "assets/jadeed-identity/21_box.webp",
-    "focus": "50% 50%",
+    "focus": "55% 68%",
     "gallery": [
       {
         "src": "assets/jadeed-identity/01_cover.webp"
@@ -549,7 +549,8 @@
       {
         "src": "assets/dan-identity/31_thanks.webp"
       }
-    ]
+    ],
+    "featured": false
   },
   {
     "id": "ula",
