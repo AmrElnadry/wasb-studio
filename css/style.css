@@ -744,3 +744,42 @@ html[lang="en"] .pano__all { text-transform: uppercase; letter-spacing: .06em; f
   .pair__blue img { height: 54px; }
   .pair__x { height: 60px; }
 }
+
+/* ---------- service pages (/services/) ---------- */
+.svc-head__cta { display: flex; justify-content: flex-end; }
+.svc-btn { display: inline-flex; align-items: center; gap: 10px; height: 52px; padding-inline: 22px; border-radius: 999px; background: var(--red); color: #fff; font-family: var(--display); font-weight: 700; font-size: 1rem; transition: background .3s, translate .45s var(--out); }
+.svc-btn svg { width: 20px; height: 20px; }
+.svc-btn:hover, .svc-btn:focus-visible { background: #a83224; translate: 0 -2px; }
+.svc { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px clamp(32px, 6vw, 96px); padding-block: clamp(40px, 7vh, 80px); border-block-start: 1px solid var(--rule); }
+.svc h2, .faq h2, .svc-end h2 { font-family: var(--display); font-weight: 800; font-size: clamp(1.4rem, 2.6vw, 2.2rem); line-height: 1.3; margin-block-end: 1rem; }
+.svc__col p { color: rgba(240, 240, 240, .86); max-width: 36rem; }
+.svc__list li { position: relative; padding-block: .7rem; padding-inline-start: 26px; border-block-end: 1px solid var(--rule); font-family: var(--display); }
+.svc__list li::before { content: ''; position: absolute; inset-inline-start: 2px; top: 50%; width: 8px; height: 8px; margin-top: -4px; background: var(--red); rotate: 45deg; }
+.faq { padding-block: clamp(40px, 7vh, 80px); border-block-start: 1px solid var(--rule); }
+.faq details { border-block-end: 1px solid var(--rule); max-width: 900px; }
+.faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 16px; padding-block: 1.1rem; font-family: var(--display); font-weight: 700; font-size: 1.08rem; transition: color .3s; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: '+'; color: var(--red); font-size: 1.4rem; line-height: 1; transition: rotate .3s var(--out); }
+.faq details[open] summary::after { rotate: 45deg; }
+.faq summary:hover { color: var(--red); }
+.faq details p { padding-block-end: 1.2rem; color: rgba(240, 240, 240, .86); max-width: 44rem; }
+.svc-end { padding-block: clamp(56px, 10vh, 120px); border-block-start: 1px solid var(--rule); text-align: center; display: grid; justify-items: center; gap: 10px; }
+.svc-end h2 { color: var(--red); font-size: clamp(2rem, 5vw, 4rem); font-weight: 900; margin: 0; }
+.svc-end p { color: var(--mute); margin-block-end: 1rem; }
+.svc-rows { padding-block-end: clamp(48px, 8vh, 100px); }
+.svc-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 16px clamp(16px, 3vw, 48px); padding-block: clamp(22px, 4vh, 40px); border-block-start: 1px solid var(--rule); transition: color .3s; }
+.svc-row:last-child { border-block-end: 1px solid var(--rule); }
+.svc-row__n { font-family: var(--display); color: var(--mute); font-size: .95rem; }
+.svc-row h2 { font-family: var(--display); font-weight: 800; font-size: clamp(1.5rem, 3.6vw, 3rem); line-height: 1.25; transition: color .3s; }
+.svc-row p { color: var(--mute); margin-block-start: .4rem; max-width: 40rem; }
+.svc-row__go { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--rule); transition: background .3s, translate .45s var(--out); }
+.svc-row__go svg { width: 20px; height: 20px; }
+html[dir="rtl"] .svc-row__go svg { scale: -1 1; }
+.svc-row:hover h2, .svc-row:focus-visible h2 { color: var(--red); }
+.svc-row:hover .svc-row__go { background: var(--red); translate: calc(var(--dir) * 6px) -6px; }
+@media (max-width: 820px) {
+  .svc { grid-template-columns: minmax(0, 1fr); }
+  .svc-head__cta { justify-content: flex-start; }
+  .svc-row { grid-template-columns: minmax(0, 1fr) auto; }
+  .svc-row__n { display: none; }
+}

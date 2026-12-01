@@ -118,7 +118,18 @@
     "worksPage.title": "أعمال وثب",
     "worksPage.note": "جميع المشاريع التي صممناها في الهوية البصرية والملفات التعريفية والمواقع.",
     "page.services": "الخدمات",
-    "intro.skip": "تخطَّ المقدمة"
+    "intro.skip": "تخطَّ المقدمة",
+    "svcPage.offer": "ما نقدّمه",
+    "svcPage.get": "ما تستلمه",
+    "svcPage.faq": "أسئلة شائعة",
+    "svcPage.ask": "اسألنا على واتساب",
+    "svcPage.more": "تفاصيل الخدمة",
+    "svcPage.waMsg": "مرحباً، أرغب في الاستفسار عن خدمة «{name}».",
+    "svcPage.qArea": "هل تعملون مع شركات خارج الرياض؟",
+    "svcPage.aArea": "نعم. مقرّنا في حي الفلاح بالرياض، ونعمل مع الشركات الناشئة والمتوسطة في جميع القطاعات داخل المملكة العربية السعودية.",
+    "svcPage.qGet": "ماذا أستلم في نهاية المشروع؟",
+    "svcPage.qStart": "كيف أبدأ مشروعي معكم؟",
+    "svcPage.aStart": "راسلنا على واتساب {wa} أو على البريد {email}، وأخبرنا عن شركتك وما تحتاجه."
   },
   "en": {
     "nav.sites": "Websites",
@@ -239,6 +250,17 @@
     "worksPage.title": "WASB Work",
     "worksPage.note": "Every project we have designed across brand identity, company profiles and websites.",
     "page.services": "Services",
-    "intro.skip": "Skip intro"
+    "intro.skip": "Skip intro",
+    "svcPage.offer": "What we do",
+    "svcPage.get": "What you receive",
+    "svcPage.faq": "Common questions",
+    "svcPage.ask": "Ask us on WhatsApp",
+    "svcPage.more": "About this service",
+    "svcPage.waMsg": "Hello, I would like to ask about your {name} service.",
+    "svcPage.qArea": "Do you work with companies outside Riyadh?",
+    "svcPage.aArea": "Yes. We are based in Al Falah, Riyadh, and work with startups and SMEs across all sectors throughout Saudi Arabia.",
+    "svcPage.qGet": "What do I receive at the end?",
+    "svcPage.qStart": "How do I start a project with you?",
+    "svcPage.aStart": "Message us on WhatsApp at {wa} or email {email}, and tell us about your company and what you need."
   }
 }
