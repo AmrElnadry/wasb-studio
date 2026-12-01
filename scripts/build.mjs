@@ -136,15 +136,17 @@ const org = {
   hasOfferCatalog: { '@type': 'OfferCatalog', name: 'الخدمات', itemListElement: SERVICES.map(s => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', '@id': s.url + '#service', name: s.ar, alternateName: s.en, description: s.dAr, url: s.url, areaServed: 'SA' } })) }
 };
 
-// ---------- tracking: Search Console check, Meta Pixel, and WhatsApp clicks ----------
+// ---------- tracking: Search Console and Meta domain checks, Meta Pixel, and WhatsApp clicks ----------
 // Every page carries the click listener. A tap on a wa.me link with a number is a lead (Meta: Contact);
 // a wa.me link without a number is a share. Each also goes to window.dataLayer, ready for GA4 or Tag Manager.
 // data-wa on a link names where it was tapped (contact, project:<id>, service:<id>); otherwise the page path.
 const gsc = String(TR.googleSiteVerification || '').trim(), pixel = String(TR.metaPixelId || '').replace(/\D/g, '');
+const fbDomain = String(TR.metaDomainVerification || '').trim();
 // A tap on a tel: link is a lead too (Meta: Contact, category phone; dataLayer: phone_click).
 const waTrack = `<script>(function(){function h(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me/"],a[href^="tel:"]');if(!a)return;var tel=a.href.indexOf('tel:')===0,lead=tel||/wa\\.me\\/\\d/.test(a.href),src=a.getAttribute('data-wa')||location.pathname,dl=window.dataLayer=window.dataLayer||[];if(window.fbq){if(lead)fbq('track','Contact',{content_name:src,content_category:tel?'phone':'whatsapp'});else fbq('trackCustom','ShareWhatsApp',{content_name:src});}dl.push({event:tel?'phone_click':lead?'whatsapp_click':'whatsapp_share',wa_source:src,page_language:document.documentElement.lang});}document.addEventListener('click',h,true);document.addEventListener('auxclick',h,true);})();</script>`;
 const trackHead = [
   gsc && `<meta name="google-site-verification" content="${esc(gsc)}">`,
+  fbDomain && `<meta name="facebook-domain-verification" content="${esc(fbDomain)}">`,
   pixel && `<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','${pixel}');fbq('track','PageView');</script>`,
   waTrack
 ].filter(Boolean).join('\n');
