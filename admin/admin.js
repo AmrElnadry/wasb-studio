@@ -334,8 +334,12 @@
         <div class="panel__head"><h2>صورة الغلاف</h2><button class="btn btn--sm" type="button" data-act="cover">${p.cover ? 'تغيير الصورة' : 'اختيار صورة'}</button></div>
         ${p.cover ? `<div class="cover">
           <div class="cover__img" data-act="focus"><img src="${esc(imgUrl(p.cover))}" alt=""><span class="cover__dot" style="left:${esc((p.focus || '50% 50%').split(' ')[0])};top:${esc((p.focus || '50% 50%').split(' ')[1])}"></span></div>
-          <div class="cover__side"><div class="cover__crop"><img src="${esc(imgUrl(p.cover))}" alt="" style="object-position:${esc(p.focus || '50% 50%')}"></div>
-          <p>اضغط على الصورة الكبيرة لتحديد أهم نقطة فيها، حتى لا يقطعها القص في صفحة الأعمال. المعاينة الصغيرة توضح الشكل النهائي.</p></div>
+          <div class="cover__side">
+            <div class="cover__crops">
+              <figure><div class="cover__crop cover__crop--wide"><img src="${esc(imgUrl(p.cover))}" alt="" style="object-position:${esc(p.focus || '50% 50%')}"></div><figcaption>عريضة: الرئيسية والمشاركة</figcaption></figure>
+              <figure><div class="cover__crop cover__crop--square"><img src="${esc(imgUrl(p.cover))}" alt="" style="object-position:${esc(p.focus || '50% 50%')}"></div><figcaption>مربعة: الجوال</figcaption></figure>
+            </div>
+            <p>اضغط على الصورة الكبيرة لتحديد أهم نقطة فيها. الموقع يقص الغلاف بأشكال مختلفة، والمعاينتان توضحان كيف سيظهر بعد القص.</p></div>
         </div>` : '<p class="panel__note" style="margin:0">يجب أن يكون للمشروع صورة غلاف.</p>'}
       </div>
 
@@ -470,7 +474,7 @@
         const x = Math.round(((e.clientX - r.left) / r.width) * 100), y = Math.round(((e.clientY - r.top) / r.height) * 100);
         p.focus = `${x}% ${y}%`;
         $('.cover__dot', el).style.left = x + '%'; $('.cover__dot', el).style.top = y + '%';
-        $('.cover__crop img').style.objectPosition = p.focus;
+        $$('.cover__crop img').forEach(im => { im.style.objectPosition = p.focus; });
         syncDirty(); return;
       }
       if (act === 'g-pick') {
