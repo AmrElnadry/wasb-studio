@@ -1,0 +1,53 @@
+[
+  {
+    "id": "brand-identity",
+    "svc": 0,
+    "filter": "identity",
+    "name": { "ar": "تصميم شعار وهوية بصرية", "en": "Logo and brand identity design" },
+    "title": { "ar": "تصميم شعار وهوية بصرية في السعودية", "en": "Logo and brand identity design in Saudi Arabia" },
+    "about": {
+      "ar": "تصميم شعار وهوية بصرية لشركة أو منتج أو فعالية، وتطوير الهوية البصرية القائمة، مع دليل استخدام الهوية.",
+      "en": "Logo and visual identity for a company, product or event, rebranding of existing identities, and brand guidelines."
+    },
+    "faq": [
+      {
+        "q": { "ar": "هل تطوّرون هوية بصرية قائمة؟", "en": "Do you rework an existing identity?" },
+        "a": { "ar": "نعم. نصمّم هويات جديدة لشركة أو منتج أو فعالية، ونطوّر الهويات القائمة، مع دليل استخدام يحفظ الهوية بعد التسليم.", "en": "Yes. We design new identities for a company, product or event, and rework existing ones, with a usage guideline that protects the identity after handover." }
+      }
+    ]
+  },
+  {
+    "id": "website-design",
+    "svc": 1,
+    "filter": "website",
+    "name": { "ar": "تصميم وتطوير المواقع الإلكترونية", "en": "Website design and development" },
+    "title": { "ar": "تصميم وتطوير مواقع الشركات في السعودية", "en": "Company website design and development in Saudi Arabia" },
+    "about": {
+      "ar": "تصميم مواقع إلكترونية للشركات وتطويرها وإطلاقها.",
+      "en": "Company websites, designed, built and launched."
+    },
+    "faq": [
+      {
+        "q": { "ar": "هل تتولّون تطوير الموقع وإطلاقه أيضاً؟", "en": "Do you also build and launch the site?" },
+        "a": { "ar": "نعم. نصمّم الموقع ونطوّره ونطلقه. من المواقع التي أطلقناها: {sites}.", "en": "Yes. We design, build and launch the site. Sites we have launched include {sites}." }
+      }
+    ]
+  },
+  {
+    "id": "company-profile",
+    "svc": 2,
+    "filter": "profile",
+    "name": { "ar": "تصميم بروفايل الشركة", "en": "Company profile design" },
+    "title": { "ar": "تصميم بروفايل شركة وملف تعريفي في السعودية", "en": "Company profile design in Saudi Arabia" },
+    "about": {
+      "ar": "تصميم بروفايل شركة مطبوع ورقمي، وبروشورات ومطبوعات تسويقية.",
+      "en": "Printed and digital company profiles, brochures and marketing print."
+    },
+    "faq": [
+      {
+        "q": { "ar": "هل تصمّمون البروفايل بالعربية والإنجليزية؟", "en": "Do you design the profile in Arabic and English?" },
+        "a": { "ar": "نعم، بالعربية أو بالإنجليزية أو بالنسختين، مطبوعاً ورقمياً.", "en": "Yes: in Arabic, in English, or both, in print and digital." }
+      }
+    ]
+  }
+]

@@ -14,6 +14,9 @@ const SITE = 'https://wasb.studio/';
 const root = fileURLToPath(new URL('..', import.meta.url));
 const read = f => JSON.parse(readFileSync(root + 'content/' + f, 'utf8'));
 const P = read('projects.json'), S = read('sites.json'), C = read('contact.json'), T = read('tags.json'), I = read('texts.json');
+// the three service pages (content/services.json) and the site's tracking IDs (content/tracking.json; empty = off)
+const SV = read('services.json');
+const TR = existsSync(root + 'content/tracking.json') ? read('tracking.json') : {};
 
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const abs = p => !p ? '' : /^(https?:)?\//.test(p) ? p : '/' + p;
@@ -116,15 +119,9 @@ const mainJs = readFileSync(root + 'js/main.js', 'utf8');
 const VC = hash(css), VP = hash(pageJs), VM = hash(mainJs);
 
 // ---------- structured data ----------
-const SERVICES = [
-  { ar: 'تصميم شعار وهوية بصرية', en: 'Logo and brand identity design',
-    dAr: 'تصميم شعار وهوية بصرية لشركة أو منتج أو فعالية، وتطوير الهوية البصرية القائمة، مع دليل استخدام الهوية.',
-    dEn: 'Logo and visual identity for a company, product or event, rebranding of existing identities, and brand guidelines.' },
-  { ar: 'تصميم وتطوير المواقع الإلكترونية', en: 'Website design and development',
-    dAr: 'تصميم مواقع إلكترونية للشركات وتطويرها وإطلاقها.', dEn: 'Company websites, designed, built and launched.' },
-  { ar: 'تصميم بروفايل الشركة', en: 'Company profile design',
-    dAr: 'تصميم بروفايل شركة مطبوع ورقمي، وبروشورات ومطبوعات تسويقية.', dEn: 'Printed and digital company profiles, brochures and marketing print.' }
-];
+for (const s of SV) if (!/^[a-z0-9][a-z0-9-]*$/.test(s.id || '')) throw new Error('bad service id: ' + s.id);
+const svcPath = (s, l) => `${base(l)}services/${s.id}/`;
+const SERVICES = SV.map(s => ({ ar: s.name.ar, en: s.name.en, dAr: s.about.ar, dEn: s.about.en, url: SITE + svcPath(s, 'ar').slice(1) }));
 const org = {
   '@type': 'ProfessionalService', '@id': SITE + '#studio', name: 'وثب استوديو', alternateName: ['WASB Studio', 'وثب', 'WASB'],
   description: 'استوديو تصميم وهوية بصرية في الرياض للشركات الناشئة والمتوسطة في السعودية: تصميم شعار وهوية بصرية، تطوير الهوية، بروفايل شركات وبروشورات، ومواقع إلكترونية.',
@@ -136,8 +133,21 @@ const org = {
   contactPoint: { '@type': 'ContactPoint', contactType: 'sales', telephone: C.phones && C.phones[0] ? intl(C.phones[0]) : undefined, email: C.email || undefined, availableLanguage: ['ar', 'en'], url: C.whatsapp ? 'https://wa.me/' + C.whatsapp : undefined },
   knowsLanguage: ['ar', 'en'],
   sameAs: ['https://blue-network.sa/', C.instagram, C.behance, C.linkedin, C.x].filter(Boolean),
-  hasOfferCatalog: { '@type': 'OfferCatalog', name: 'الخدمات', itemListElement: SERVICES.map(s => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s.ar, alternateName: s.en, description: s.dAr, areaServed: 'SA' } })) }
+  hasOfferCatalog: { '@type': 'OfferCatalog', name: 'الخدمات', itemListElement: SERVICES.map(s => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', '@id': s.url + '#service', name: s.ar, alternateName: s.en, description: s.dAr, url: s.url, areaServed: 'SA' } })) }
 };
+
+// ---------- tracking: Search Console check, Meta Pixel, and WhatsApp clicks ----------
+// Every page carries the click listener. A tap on a wa.me link with a number is a lead (Meta: Contact);
+// a wa.me link without a number is a share. Each also goes to window.dataLayer, ready for GA4 or Tag Manager.
+// data-wa on a link names where it was tapped (contact, project:<id>, service:<id>); otherwise the page path.
+const gsc = String(TR.googleSiteVerification || '').trim(), pixel = String(TR.metaPixelId || '').replace(/\D/g, '');
+// A tap on a tel: link is a lead too (Meta: Contact, category phone; dataLayer: phone_click).
+const waTrack = `<script>(function(){function h(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me/"],a[href^="tel:"]');if(!a)return;var tel=a.href.indexOf('tel:')===0,lead=tel||/wa\\.me\\/\\d/.test(a.href),src=a.getAttribute('data-wa')||location.pathname,dl=window.dataLayer=window.dataLayer||[];if(window.fbq){if(lead)fbq('track','Contact',{content_name:src,content_category:tel?'phone':'whatsapp'});else fbq('trackCustom','ShareWhatsApp',{content_name:src});}dl.push({event:tel?'phone_click':lead?'whatsapp_click':'whatsapp_share',wa_source:src,page_language:document.documentElement.lang});}document.addEventListener('click',h,true);document.addEventListener('auxclick',h,true);})();</script>`;
+const trackHead = [
+  gsc && `<meta name="google-site-verification" content="${esc(gsc)}">`,
+  pixel && `<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','${pixel}');fbq('track','PageView');</script>`,
+  waTrack
+].filter(Boolean).join('\n');
 const works = {
   '@type': 'ItemList', name: 'أعمال وثب استوديو',
   itemListElement: P.map((p, i) => ({ '@type': 'ListItem', position: i + 1, item: {
@@ -167,6 +177,7 @@ const sitesList = `<ul>${S.map(s => `<li><a href="${esc(s.url)}">${esc(s.label)}
 
 let ar = readFileSync(root + 'index.html', 'utf8');
 ar = put(ar, 'ld', ldTag({ '@context': 'https://schema.org', '@graph': [org, website, works] }));
+ar = put(ar, 'track', trackHead);
 ar = put(ar, 'works', tilesFor('ar'));
 ar = put(ar, 'sites', sitesList);
 ar = putSlogan(ar, 'ar');
@@ -297,6 +308,7 @@ function shell(l, { path, title, desc, image, type = 'website', ld, body, back }
 <meta name="twitter:description" content="${esc(desc)}">
 <meta name="twitter:image" content="${image}">
 ${ldTag(ld)}
+${trackHead}
 <link rel="icon" type="image/svg+xml" href="/assets/wasb/symbol.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -324,6 +336,7 @@ ${ldTag(ld)}
   <nav class="menu__links" aria-label="${esc(t('nav.menu', l))}">
     <a href="${base(l)}work/">${esc(t('nav.works', l))}</a>
     <a href="${base(l)}work/?type=website">${esc(t('nav.sites', l))}</a>
+    <a href="${base(l)}services/">${esc(t('nav.services', l))}</a>
     <a href="${base(l)}#approach">${esc(t('nav.approach', l))}</a>
     <a href="${base(l)}#about">${esc(t('nav.about', l))}</a>
     <a href="${base(l)}#contact">${esc(t('cta.start', l))}</a>
@@ -343,7 +356,7 @@ ${body}
 }
 
 // the bar under every project: share it, or start a project about it on WhatsApp
-function bar(name, url, l) {
+function bar(name, url, l, src) {
   const wa = String(C.whatsapp || '').replace(/\D/g, '');
   const msg = t('page.waMsg', l).replace('{name}', name) + '\n' + url;
   const shareText = `${name} | ${l === 'ar' ? 'وثب استوديو' : 'WASB Studio'}`;
@@ -363,7 +376,7 @@ function bar(name, url, l) {
       </div>
     </div>
     <span class="pbar__sep" aria-hidden="true"></span>
-    <a class="pbar__btn pbar__btn--start" href="${esc(start)}"${wa ? ' target="_blank" rel="noopener"' : ''}><span>${esc(t('cta.start', l))}</span></a>
+    <a class="pbar__btn pbar__btn--start" href="${esc(start)}" data-wa="${esc(src)}"${wa ? ' target="_blank" rel="noopener"' : ''}><span>${esc(t('cta.start', l))}</span></a>
   </div>
 </div>`;
 }
@@ -419,7 +432,7 @@ function page(p, i, l) {
     <div class="similar__head"><h2 id="similarTitle">${esc(t('page.similar', l))}</h2><a href="${base(l)}work/">${esc(t('page.all', l))}${chev(l)}</a></div>
     <div class="similar__grid">${similar(p, i).map(q => tile(q, l)).join('')}</div>
   </section>
-${bar(name, url, l)}`;
+${bar(name, url, l, 'project:' + p.id)}`;
   return shell(l, { path: `work/${p.id}/`, title: name, desc, image: full(shareImg.get(p.id) || p.cover), type: 'article', ld, body, back: { href: base(l) + 'work/', label: t('nav.works', l) } });
 }
 
@@ -441,6 +454,101 @@ function sitesMoved(l) {
 `;
 }
 
+const siteTileFor = (x, l) => `<a class="tile tile--site" data-tags="website" href="${esc(x.url)}" target="_blank" rel="noopener"${grey(x.src) ? ` style="--tone:${grey(x.src)}"` : ''} aria-label="${esc(x.label)}: ${esc(t('page.visit', l))}"><span class="tile__ext" aria-hidden="true">${esc(t('page.visit', l))}${arrow}</span><img src="${abs(x.src)}" alt="${esc(t('nav.sites', l) + ' · ' + x.label)}" loading="lazy" decoding="async"><span class="tile__cap"><span class="tile__kind">${esc((T.website && T.website[l]) || t('nav.sites', l))}</span><span class="tile__name" dir="ltr">${esc(x.label)}</span></span><span class="tile__go" aria-hidden="true">${arrow}</span></a>`;
+
+// ---------- service pages: /services/<id>/ and the /services/ hub ----------
+const waNum = String(C.whatsapp || '').replace(/\D/g, '');
+const svcItems = (s, l) => ['a', 'b', 'c', 'd'].map(k => `svc.${s.svc}.${k}`).filter(k => I.ar[k]).map(k => t(k, l));
+// questions every service page answers, then the service's own (content/services.json); answers use only facts the site already states
+function svcFaq(s, l) {
+  const list = (l === 'ar' ? '، ' : ', ');
+  const fill = x => x.replace('{sites}', S.map(z => z.label).join(list)).replace('{wa}', waNum ? intl(waNum) : '').replace('{email}', C.email || '');
+  return [
+    { q: t('svcPage.qGet', l), a: svcItems(s, l).join(list) + (l === 'ar' ? '.' : '.') },
+    ...(s.faq || []).map(f => ({ q: L(f.q, l), a: fill(L(f.a, l)) })),
+    { q: t('svcPage.qArea', l), a: t('svcPage.aArea', l) },
+    ...(waNum || C.email ? [{ q: t('svcPage.qStart', l), a: fill(t('svcPage.aStart', l)) }] : [])
+  ];
+}
+// related work: the service's projects, the ones on the home page first; websites show the launched sites
+function svcWork(s, l) {
+  if (s.filter === 'website') return S.slice(0, 4).map(x => siteTileFor(x, l));
+  const keys = WALL_FILTERS[s.filter] || [];
+  return P.filter(p => p.tags.some(k => keys.includes(k))).sort((a, b) => (b.featured !== false) - (a.featured !== false)).slice(0, 4).map(p => tile(p, l));
+}
+const waBtn = (s, l, cls = '') => {
+  if (!waNum) return `<a class="svc-btn${cls}" href="${base(l)}#contact"><span>${esc(t('cta.start', l))}</span>${arrow}</a>`;
+  const msg = t('svcPage.waMsg', l).replace('{name}', L(s.name, l)) + '\n' + SITE + svcPath(s, l).slice(1);
+  return `<a class="svc-btn${cls}" href="https://wa.me/${waNum}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener" data-wa="service:${s.id}"><svg aria-hidden="true"><use href="#i-wa"/></svg><span>${esc(t('svcPage.ask', l))}</span></a>`;
+};
+function servicePage(s, l) {
+  const name = L(s.name, l), title = L(s.title, l), url = SITE + svcPath(s, l).slice(1);
+  const lede = t(`svc.${s.svc}.text`, l), about = L(s.about, l);
+  const desc = `${about} ${lede}`.replace(/\s+/g, ' ').trim();
+  const faq = svcFaq(s, l), work = svcWork(s, l);
+  const studio = l === 'ar' ? 'وثب استوديو' : 'WASB Studio';
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'Service', '@id': SITE + svcPath(s, 'ar').slice(1) + '#service', name, alternateName: L(s.name, l === 'ar' ? 'en' : 'ar'), serviceType: name, description: desc, url, inLanguage: l,
+      provider: { '@type': 'ProfessionalService', '@id': SITE + '#studio', name: 'وثب استوديو', url: SITE },
+      areaServed: { '@type': 'Country', name: 'Saudi Arabia' },
+      hasOfferCatalog: { '@type': 'OfferCatalog', name: t('svcPage.get', l), itemListElement: svcItems(s, l).map(x => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: x } })) } },
+    { '@type': 'FAQPage', mainEntity: faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+    { '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: studio, item: SITE + base(l).slice(1) },
+      { '@type': 'ListItem', position: 2, name: t('nav.services', l), item: SITE + base(l).slice(1) + 'services/' },
+      { '@type': 'ListItem', position: 3, name, item: url } ] }
+  ] };
+  const body = `  <header class="case__head">
+    <div class="wrap">
+      <div>
+        <p class="pg__crumb"><a href="${base(l)}">${esc(t('page.home', l))}</a> <span aria-hidden="true">/</span> <a href="${base(l)}services/">${esc(t('nav.services', l))}</a></p>
+        <h1 class="case__title">${esc(name)}</h1>
+        <p class="case__line">${esc(lede)}</p>
+      </div>
+      <div class="svc-head__cta">${waBtn(s, l)}</div>
+    </div>
+  </header>
+  <section class="svc wrap">
+    <div class="svc__col"><h2>${esc(t('svcPage.offer', l))}</h2><p>${esc(about)}</p></div>
+    <div class="svc__col"><h2>${esc(t('svcPage.get', l))}</h2><ul class="svc__list">${svcItems(s, l).map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+  </section>${work.length ? `
+  <section class="similar" aria-labelledby="svcWork">
+    <div class="similar__head"><h2 id="svcWork">${esc(t(`svc.${s.svc}.cta`, l))}</h2><a href="${base(l)}work/?type=${s.filter}">${esc(t('page.all', l))}${chev(l)}</a></div>
+    <div class="similar__grid">${work.join('')}</div>
+  </section>` : ''}
+  <section class="faq wrap" aria-labelledby="svcFaq">
+    <h2 id="svcFaq">${esc(t('svcPage.faq', l))}</h2>
+    ${faq.map((f, k) => `<details${k === 0 ? ' open' : ''}><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('\n    ')}
+  </section>
+  <section class="svc-end wrap">
+    <h2>${esc(t('contact.title', l))}</h2>
+    <p>${esc(t('contact.lede', l))}</p>
+    ${waBtn(s, l)}
+  </section>`;
+  // the share image: the cover of the service's first project (1200x630), else the site's own
+  const lead = P.find(p => p.featured !== false && p.tags.some(k => (WALL_FILTERS[s.filter] || []).includes(k)) && shareImg.has(p.id));
+  const image = lead ? full(shareImg.get(lead.id)) : SITE + `assets/share-${l}.jpg`;
+  return shell(l, { path: `services/${s.id}/`, title, desc, image, ld, body, back: { href: base(l) + 'services/', label: t('nav.services', l) } });
+}
+function servicesHub(l) {
+  const title = l === 'ar' ? 'خدمات التصميم والهوية البصرية في السعودية' : 'Design and brand identity services in Saudi Arabia', desc = t('services.title', l) + ' ' + SV.map(s => L(s.name, l)).join(l === 'ar' ? '، ' : ', ') + '.';
+  const url = SITE + base(l).slice(1) + 'services/';
+  const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description: desc, url, inLanguage: l, about: { '@id': SITE + '#studio' },
+    mainEntity: { '@type': 'ItemList', itemListElement: SV.map((s, k) => ({ '@type': 'ListItem', position: k + 1, name: L(s.name, l), url: SITE + svcPath(s, l).slice(1) })) } };
+  const body = `  <header class="case__head">
+    <div class="wrap">
+      <div>
+        <p class="pg__crumb"><a href="${base(l)}">${esc(t('page.home', l))}</a> <span aria-hidden="true">/</span> ${esc(t('nav.services', l))}</p>
+        <h1 class="case__title">${esc(t('services.title', l))}</h1>
+      </div>
+    </div>
+  </header>
+  <section class="svc-rows wrap">
+    ${SV.map((s, k) => `<a class="svc-row" href="${svcPath(s, l)}"><span class="svc-row__n">${pad(k + 1)}</span><span class="svc-row__t"><h2>${esc(L(s.name, l))}</h2><p>${esc(t(`svc.${s.svc}.text`, l))}</p></span><span class="svc-row__go" aria-hidden="true">${arrow}</span></a>`).join('\n    ')}
+  </section>`;
+  return shell(l, { path: 'services/', title, desc, image: SITE + `assets/share-${l}.jpg`, ld, body });
+}
+
 // every project, shown on the home page or not, with the same filters as the home page
 function worksPage(l) {
   const title = t('worksPage.title', l), desc = t('worksPage.note', l);
@@ -449,7 +557,7 @@ function worksPage(l) {
     about: { '@id': SITE + '#studio' },
     mainEntity: { '@type': 'ItemList', itemListElement: [...P.map(p => ({ url: SITE + workPath(p.id, l).slice(1), name: L(p.name, l) })), ...S.map(x => ({ url: x.url, name: x.label }))].map((x, k) => ({ '@type': 'ListItem', position: k + 1, ...x })) } };
   const used = Object.keys(WALL_FILTERS).filter(f => f === 'website' ? S.length || P.some(p => p.tags.includes('website')) : P.some(p => p.tags.some(k => WALL_FILTERS[f].includes(k))));
-  const siteTile = x => `<a class="tile tile--site" data-tags="website" href="${esc(x.url)}" target="_blank" rel="noopener"${grey(x.src) ? ` style="--tone:${grey(x.src)}"` : ''} aria-label="${esc(x.label)}: ${esc(t('page.visit', l))}"><span class="tile__ext" aria-hidden="true">${esc(t('page.visit', l))}${arrow}</span><img src="${abs(x.src)}" alt="${esc(t('nav.sites', l) + ' · ' + x.label)}" loading="lazy" decoding="async"><span class="tile__cap"><span class="tile__kind">${esc((T.website && T.website[l]) || t('nav.sites', l))}</span><span class="tile__name" dir="ltr">${esc(x.label)}</span></span><span class="tile__go" aria-hidden="true">${arrow}</span></a>`;
+  const siteTile = x => siteTileFor(x, l);
   const body = `  <header class="case__head">
     <div class="wrap">
       <div>
@@ -469,7 +577,11 @@ function worksPage(l) {
   return shell(l, { path: 'work/', title, desc, image: SITE + `assets/share-${l}.jpg`, ld, body });
 }
 
-for (const dir of ['work', 'en/work', 'sites', 'en/sites']) rmSync(root + dir, { recursive: true, force: true });
+for (const dir of ['work', 'en/work', 'sites', 'en/sites', 'services', 'en/services']) rmSync(root + dir, { recursive: true, force: true });
+for (const l of ['ar', 'en']) {
+  write(`${base(l).slice(1)}services/index.html`, servicesHub(l));
+  SV.forEach(s => write(`${base(l).slice(1)}services/${s.id}/index.html`, servicePage(s, l)));
+}
 P.forEach((p, i) => { write(`work/${p.id}/index.html`, page(p, i, 'ar')); write(`en/work/${p.id}/index.html`, page(p, i, 'en')); });
 write('work/index.html', worksPage('ar')); write('en/work/index.html', worksPage('en'));
 write('sites/index.html', sitesMoved('ar')); write('en/sites/index.html', sitesMoved('en'));
@@ -486,6 +598,8 @@ ${imgs.map(s => `    <image:image><image:loc>${full(s)}</image:loc></image:image
 writeFileSync(root + 'sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${entry('', 'en/', P.map(p => p.cover))}
+${entry('services/', 'en/services/', [])}
+${SV.map(s => entry(`services/${s.id}/`, `en/services/${s.id}/`, [])).join('\n')}
 ${entry('work/', 'en/work/', P.map(p => p.cover))}
 ${P.map(p => entry(`work/${p.id}/`, `en/work/${p.id}/`, [p.cover, ...gimgs(p)].filter((s, k, a) => a.indexOf(s) === k).slice(0, 30))).join('\n')}
 </urlset>
@@ -502,7 +616,11 @@ writeFileSync(root + 'llms.txt', `# وثب استوديو (WASB Studio)
 
 ## الخدمات / Services
 
-${SERVICES.map(s => `- ${s.ar} / ${s.en}: ${s.dAr} ${s.dEn}`).join('\n')}
+${SV.map(s => `- [${s.name.ar} / ${s.name.en}](${SITE}services/${s.id}/): ${s.about.ar} ${s.about.en} (English: ${SITE}en/services/${s.id}/)`).join('\n')}
+
+## أسئلة شائعة / FAQ
+
+${svcFaq(SV[0], 'ar').slice(-2).map((f, k) => { const e = svcFaq(SV[0], 'en').slice(-2)[k]; return `- ${f.q} ${f.a}\n  ${e.q} ${e.a}`; }).join('\n')}
 
 ## أعمال مختارة / Selected work
 

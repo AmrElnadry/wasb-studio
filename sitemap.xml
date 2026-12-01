@@ -2,306 +2,722 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://wasb.studio/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/"/>
-    <image:image><image:loc>https://wasb.studio/assets/ula/artwork-h.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/cards.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/alkamal/cover-dark.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/logo-2.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/front-0.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-alraeda-profile/02-closed-stack.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/20_directory_sign.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/05_construction.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/21_box.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/06_versions.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/ula/993b20c7-0d06-490a-a5c4-41be4c5869b5.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/alkamal-profile/covers.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt-profile/rolled-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/qimam/spread-values-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/sapac/ps-industrial-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/09-hang-tag.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/greazy/greazy-logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/darsas/ps-spread-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/03-logo.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://wasb.studio/en/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/"/>
-    <image:image><image:loc>https://wasb.studio/assets/ula/artwork-h.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/cards.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/alkamal/cover-dark.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/logo-2.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/front-0.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-alraeda-profile/02-closed-stack.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/20_directory_sign.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/05_construction.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/21_box.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/06_versions.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/ula/993b20c7-0d06-490a-a5c4-41be4c5869b5.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/alkamal-profile/covers.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt-profile/rolled-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/qimam/spread-values-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/sapac/ps-industrial-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/09-hang-tag.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/greazy/greazy-logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/darsas/ps-spread-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/03-logo.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://wasb.studio/sites/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/sites/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/sites/"/>
-    <image:image><image:loc>https://wasb.studio/assets/web/alkamal-full.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/web/vendviz-full.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/web/jadeed-full.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/web/viora-full.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/web/blue-full-v3.webp</image:loc></image:image>
+    <loc>https://wasb.studio/services/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/services/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/services/"/>
+
   </url>
   <url>
-    <loc>https://wasb.studio/en/sites/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/sites/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/sites/"/>
-    <image:image><image:loc>https://wasb.studio/assets/web/alkamal-full.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/web/vendviz-full.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/web/jadeed-full.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/web/viora-full.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/web/blue-full-v3.webp</image:loc></image:image>
+    <loc>https://wasb.studio/en/services/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/services/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/services/"/>
+
+  </url>
+  <url>
+    <loc>https://wasb.studio/services/brand-identity/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/services/brand-identity/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/services/brand-identity/"/>
+
+  </url>
+  <url>
+    <loc>https://wasb.studio/en/services/brand-identity/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/services/brand-identity/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/services/brand-identity/"/>
+
+  </url>
+  <url>
+    <loc>https://wasb.studio/services/website-design/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/services/website-design/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/services/website-design/"/>
+
+  </url>
+  <url>
+    <loc>https://wasb.studio/en/services/website-design/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/services/website-design/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/services/website-design/"/>
+
+  </url>
+  <url>
+    <loc>https://wasb.studio/services/company-profile/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/services/company-profile/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/services/company-profile/"/>
+
+  </url>
+  <url>
+    <loc>https://wasb.studio/en/services/company-profile/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/services/company-profile/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/services/company-profile/"/>
+
+  </url>
+  <url>
+    <loc>https://wasb.studio/work/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/"/>
+    <image:image><image:loc>https://wasb.studio/assets/dan-alraeda-profile/02-closed-stack.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/20_directory_sign.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/05_construction.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/21_box.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/06_versions.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/ula/993b20c7-0d06-490a-a5c4-41be4c5869b5.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/alkamal-profile/covers.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt-profile/rolled-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/qimam/spread-values-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/sapac/ps-industrial-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/09-hang-tag.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/greazy/greazy-logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/darsas/ps-spread-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/03-logo.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://wasb.studio/en/work/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/"/>
+    <image:image><image:loc>https://wasb.studio/assets/dan-alraeda-profile/02-closed-stack.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/20_directory_sign.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/05_construction.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/21_box.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/06_versions.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/ula/993b20c7-0d06-490a-a5c4-41be4c5869b5.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/alkamal-profile/covers.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt-profile/rolled-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/qimam/spread-values-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/sapac/ps-industrial-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/09-hang-tag.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/greazy/greazy-logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/darsas/ps-spread-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/03-logo.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://wasb.studio/work/dan-alraeda-profile/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/dan-alraeda-profile/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/dan-alraeda-profile/"/>
+    <image:image><image:loc>https://wasb.studio/assets/dan-alraeda-profile/02-closed-stack.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-alraeda-profile/01-covers.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-alraeda-profile/03-spread-about.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-alraeda-profile/04-spread-partners.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-alraeda-profile/05-spread-about-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-alraeda-profile/06-spread-technical-office.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-alraeda-profile/07-rolled-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-alraeda-profile/08-page-turn.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://wasb.studio/en/work/dan-alraeda-profile/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/dan-alraeda-profile/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/dan-alraeda-profile/"/>
+    <image:image><image:loc>https://wasb.studio/assets/dan-alraeda-profile/02-closed-stack.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-alraeda-profile/01-covers.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-alraeda-profile/03-spread-about.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-alraeda-profile/04-spread-partners.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-alraeda-profile/05-spread-about-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-alraeda-profile/06-spread-technical-office.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-alraeda-profile/07-rolled-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-alraeda-profile/08-page-turn.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://wasb.studio/work/tegara-identity/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/tegara-identity/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/tegara-identity/"/>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/20_directory_sign.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/01_cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/02_about.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/03_services.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/04_logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/05_construction.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/06_versions.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/07_symbol_digital.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/08_colours.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/09_typography.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/10_graphic_language.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/11_icons.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/12_photography.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/13_website.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/14_macbook_home.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/15_centre_page.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/16_macbook_centre.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/17_mobile.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/18_iphones.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/19_wayfinding.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/21_social.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/22_stationery_system.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/23_stationery.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/24_business_cards.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/25_site_hoarding.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/26_billboard.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/27_shopping_bag.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/28_rollup.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/29_thanks.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://wasb.studio/en/work/tegara-identity/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/tegara-identity/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/tegara-identity/"/>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/20_directory_sign.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/01_cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/02_about.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/03_services.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/04_logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/05_construction.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/06_versions.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/07_symbol_digital.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/08_colours.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/09_typography.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/10_graphic_language.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/11_icons.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/12_photography.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/13_website.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/14_macbook_home.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/15_centre_page.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/16_macbook_centre.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/17_mobile.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/18_iphones.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/19_wayfinding.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/21_social.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/22_stationery_system.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/23_stationery.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/24_business_cards.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/25_site_hoarding.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/26_billboard.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/27_shopping_bag.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/28_rollup.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/tegara-identity/29_thanks.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://wasb.studio/work/meshkah-identity/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/meshkah-identity/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/meshkah-identity/"/>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/05_construction.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/01_cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/02_about.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/03_services.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/04_logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/06_versions.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/07_symbol_digital.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/08_colours.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/09_typography.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/10_graphic_language.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/11_icons.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/12_photography.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/13_website.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/14_imac_website.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/15_console.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/16_imac_console.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/17_ui_kit.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/18_mobile.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/19_iphones.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/20_social.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/21_stationery_system.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/22_stationery.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/23_business_cards.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/24_notebook.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/25_badge_mug.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/26_conference_room.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/27_reception.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/28_rollup.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/29_billboard.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/30_thanks.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://wasb.studio/en/work/meshkah-identity/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/meshkah-identity/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/meshkah-identity/"/>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/05_construction.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/01_cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/02_about.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/03_services.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/04_logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/06_versions.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/07_symbol_digital.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/08_colours.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/09_typography.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/10_graphic_language.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/11_icons.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/12_photography.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/13_website.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/14_imac_website.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/15_console.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/16_imac_console.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/17_ui_kit.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/18_mobile.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/19_iphones.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/20_social.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/21_stationery_system.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/22_stationery.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/23_business_cards.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/24_notebook.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/25_badge_mug.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/26_conference_room.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/27_reception.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/28_rollup.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/29_billboard.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/meshkah-identity/30_thanks.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://wasb.studio/work/jadeed-identity/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/jadeed-identity/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/jadeed-identity/"/>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/21_box.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/01_cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/02_about.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/03_personality.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/04_logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/05_anatomy.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/06_versions.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/07_app_icon.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/08_colours.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/09_typography.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/10_graphic_language.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/11_icons.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/12_photography.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/13_web_home.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/14_laptop_home.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/15_web_pages.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/16_laptop_product.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/17_mobile.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/18_iphones.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/19_ui_kit.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/20_social.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/22_boxes.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/23_bags.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/24_business_cards.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/25_billboard.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/26_fleet.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/27_uniform.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/28_thanks.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://wasb.studio/en/work/jadeed-identity/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/jadeed-identity/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/jadeed-identity/"/>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/21_box.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/01_cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/02_about.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/03_personality.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/04_logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/05_anatomy.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/06_versions.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/07_app_icon.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/08_colours.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/09_typography.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/10_graphic_language.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/11_icons.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/12_photography.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/13_web_home.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/14_laptop_home.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/15_web_pages.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/16_laptop_product.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/17_mobile.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/18_iphones.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/19_ui_kit.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/20_social.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/22_boxes.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/23_bags.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/24_business_cards.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/25_billboard.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/26_fleet.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/27_uniform.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/jadeed-identity/28_thanks.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://wasb.studio/work/dan-identity/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/dan-identity/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/dan-identity/"/>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/06_versions.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/01_cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/02_about.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/03_values.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/04_logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/05_construction.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/07_colours.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/08_typography.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/09_pattern.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/10_icons_figures.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/11_photography.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/12_business_cards.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/13_card_studio.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/14_card_emboss.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/15_folder_open.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/16_folder_closed.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/17_company_profile.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/18_notebook.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/19_social.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/20_instagram.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/21_website.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/22_conference.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/23_wall_sign.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/24_flags.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/25_billboard.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/26_site_banners.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/27_rollup.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/28_fleet.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/29_uniform.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/30_gifts.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://wasb.studio/en/work/dan-identity/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/dan-identity/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/dan-identity/"/>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/06_versions.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/01_cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/02_about.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/03_values.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/04_logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/05_construction.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/07_colours.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/08_typography.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/09_pattern.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/10_icons_figures.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/11_photography.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/12_business_cards.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/13_card_studio.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/14_card_emboss.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/15_folder_open.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/16_folder_closed.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/17_company_profile.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/18_notebook.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/19_social.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/20_instagram.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/21_website.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/22_conference.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/23_wall_sign.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/24_flags.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/25_billboard.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/26_site_banners.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/27_rollup.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/28_fleet.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/29_uniform.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/dan-identity/30_gifts.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://wasb.studio/work/ula/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/ula/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/ula/"/>
+    <image:image><image:loc>https://wasb.studio/assets/ula/993b20c7-0d06-490a-a5c4-41be4c5869b5.webp</image:loc></image:image>
     <image:image><image:loc>https://wasb.studio/assets/ula/artwork-h.webp</image:loc></image:image>
     <image:image><image:loc>https://wasb.studio/assets/ula/backpack.webp</image:loc></image:image>
     <image:image><image:loc>https://wasb.studio/assets/ula/pillow.webp</image:loc></image:image>
     <image:image><image:loc>https://wasb.studio/assets/ula/scarf.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/ula/pin.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/ula/bottle.webp</image:loc></image:image>
     <image:image><image:loc>https://wasb.studio/assets/ula/eyemask.webp</image:loc></image:image>
     <image:image><image:loc>https://wasb.studio/assets/ula/tag.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/ula/bottle.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://wasb.studio/en/work/ula/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/ula/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/ula/"/>
+    <image:image><image:loc>https://wasb.studio/assets/ula/993b20c7-0d06-490a-a5c4-41be4c5869b5.webp</image:loc></image:image>
     <image:image><image:loc>https://wasb.studio/assets/ula/artwork-h.webp</image:loc></image:image>
     <image:image><image:loc>https://wasb.studio/assets/ula/backpack.webp</image:loc></image:image>
     <image:image><image:loc>https://wasb.studio/assets/ula/pillow.webp</image:loc></image:image>
     <image:image><image:loc>https://wasb.studio/assets/ula/scarf.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/ula/pin.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/ula/bottle.webp</image:loc></image:image>
     <image:image><image:loc>https://wasb.studio/assets/ula/eyemask.webp</image:loc></image:image>
     <image:image><image:loc>https://wasb.studio/assets/ula/tag.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/ula/bottle.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://wasb.studio/work/fzt/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/fzt/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/fzt/"/>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/guide-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/guide-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/guide-03.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/guide-05.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/guide-06.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/guide-07.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/guide-09.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/guide-11.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/guide-13.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/poster.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/pattern.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-03.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-04.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-05.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-08.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-09.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-10.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-11.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-12.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-13.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-16.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-17.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-18.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-19.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-20.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-21.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-22.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-23.webp</image:loc></image:image>
+    <loc>https://wasb.studio/work/alkamal-profile/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/alkamal-profile/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/alkamal-profile/"/>
+    <image:image><image:loc>https://wasb.studio/assets/alkamal-profile/covers.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/alkamal-profile/spread-about-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/alkamal-profile/closed-stack.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/alkamal-profile/spread-about.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/alkamal-profile/page-flip.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/alkamal-profile/rolled-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/alkamal-profile/spread-construction.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/alkamal-profile/spread-residential.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/alkamal-profile/page-turn.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://wasb.studio/en/work/fzt/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/fzt/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/fzt/"/>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/guide-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/guide-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/guide-03.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/guide-05.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/guide-06.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/guide-07.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/guide-09.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/guide-11.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/guide-13.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/poster.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/pattern.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-03.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-04.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-05.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-08.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-09.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-10.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-11.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-12.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-13.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-16.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-17.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-18.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-19.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-20.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-21.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-22.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/fzt/profile-23.webp</image:loc></image:image>
+    <loc>https://wasb.studio/en/work/alkamal-profile/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/alkamal-profile/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/alkamal-profile/"/>
+    <image:image><image:loc>https://wasb.studio/assets/alkamal-profile/covers.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/alkamal-profile/spread-about-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/alkamal-profile/closed-stack.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/alkamal-profile/spread-about.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/alkamal-profile/page-flip.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/alkamal-profile/rolled-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/alkamal-profile/spread-construction.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/alkamal-profile/spread-residential.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/alkamal-profile/page-turn.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://wasb.studio/work/iaar/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/iaar/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/iaar/"/>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/cards.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/guide-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/guide-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/guide-03.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/guide-05.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/guide-06.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/guide-08.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/guide-09.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/guide-10.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/guide-11.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/guide-12.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/logo-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/logo-05.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/logo-07.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/stationery-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/stationery-03.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/profile-1.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/profile-2.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/profile-3.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/profile-4.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/profile-5.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/profile-6.webp</image:loc></image:image>
+    <loc>https://wasb.studio/work/fzt-profile/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/fzt-profile/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/fzt-profile/"/>
+    <image:image><image:loc>https://wasb.studio/assets/fzt-profile/rolled-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt-profile/spread-values-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt-profile/covers.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt-profile/closed-stack.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt-profile/spread-about.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt-profile/page-flip.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt-profile/spread-services.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt-profile/spread-exhibitions.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt-profile/services-turn.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://wasb.studio/en/work/iaar/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/iaar/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/iaar/"/>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/cards.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/guide-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/guide-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/guide-03.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/guide-05.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/guide-06.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/guide-08.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/guide-09.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/guide-10.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/guide-11.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/guide-12.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/logo-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/logo-05.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/logo-07.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/stationery-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/stationery-03.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/profile-1.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/profile-2.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/profile-3.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/profile-4.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/profile-5.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/iaar/profile-6.webp</image:loc></image:image>
+    <loc>https://wasb.studio/en/work/fzt-profile/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/fzt-profile/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/fzt-profile/"/>
+    <image:image><image:loc>https://wasb.studio/assets/fzt-profile/rolled-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt-profile/spread-values-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt-profile/covers.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt-profile/closed-stack.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt-profile/spread-about.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt-profile/page-flip.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt-profile/spread-services.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt-profile/spread-exhibitions.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt-profile/services-turn.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://wasb.studio/work/alkamal/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/alkamal/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/alkamal/"/>
-    <image:image><image:loc>https://wasb.studio/assets/alkamal/cover-dark.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/alkamal/spread-about.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/alkamal/spread-structure.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/alkamal/spread-city.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/alkamal/spread-p1.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/alkamal/spread-p2.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/alkamal/spread-p3.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/web/alkamal.webp</image:loc></image:image>
+    <loc>https://wasb.studio/work/qimam/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/qimam/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/qimam/"/>
+    <image:image><image:loc>https://wasb.studio/assets/qimam/spread-values-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/qimam/covers.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/qimam/closed-stack.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/qimam/spread-who-we-are.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/qimam/page-flip.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/qimam/rolled-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/qimam/spread-projects.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://wasb.studio/en/work/alkamal/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/alkamal/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/alkamal/"/>
-    <image:image><image:loc>https://wasb.studio/assets/alkamal/cover-dark.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/alkamal/spread-about.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/alkamal/spread-structure.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/alkamal/spread-city.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/alkamal/spread-p1.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/alkamal/spread-p2.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/alkamal/spread-p3.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/web/alkamal.webp</image:loc></image:image>
+    <loc>https://wasb.studio/en/work/qimam/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/qimam/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/qimam/"/>
+    <image:image><image:loc>https://wasb.studio/assets/qimam/spread-values-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/qimam/covers.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/qimam/closed-stack.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/qimam/spread-who-we-are.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/qimam/page-flip.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/qimam/rolled-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/qimam/spread-projects.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://wasb.studio/work/dan/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/dan/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/dan/"/>
-    <image:image><image:loc>https://wasb.studio/assets/dan/logo-2.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/logo-1.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/logo-4.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/logo-3.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/profile-1.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/profile-2.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/profile-3.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/profile-4.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/profile-5.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/profile-6.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/profile-7.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/profile-8.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/profile-9.webp</image:loc></image:image>
+    <loc>https://wasb.studio/work/sapac/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/sapac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/sapac/"/>
+    <image:image><image:loc>https://wasb.studio/assets/sapac/ps-industrial-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/sapac/ps-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/sapac/ps-stack.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/sapac/ps-competence.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/sapac/ps-contents.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/sapac/ps-snapshot.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/sapac/ps-ongoing.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/sapac/ps-neom.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://wasb.studio/en/work/dan/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/dan/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/dan/"/>
-    <image:image><image:loc>https://wasb.studio/assets/dan/logo-2.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/logo-1.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/logo-4.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/logo-3.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/profile-1.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/profile-2.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/profile-3.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/profile-4.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/profile-5.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/profile-6.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/profile-7.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/profile-8.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/dan/profile-9.webp</image:loc></image:image>
+    <loc>https://wasb.studio/en/work/sapac/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/sapac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/sapac/"/>
+    <image:image><image:loc>https://wasb.studio/assets/sapac/ps-industrial-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/sapac/ps-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/sapac/ps-stack.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/sapac/ps-competence.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/sapac/ps-contents.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/sapac/ps-snapshot.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/sapac/ps-ongoing.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/sapac/ps-neom.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://wasb.studio/work/faiza/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/faiza/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/faiza/"/>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/09-hang-tag.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/01-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/02-logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/03-colors.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/04-typography.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/05-icon.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/06-photography.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/07-incorrect-usage.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/08-stationery.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/10-label.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/11-shopping-bag.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/12-thanks.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://wasb.studio/en/work/faiza/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/faiza/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/faiza/"/>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/09-hang-tag.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/01-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/02-logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/03-colors.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/04-typography.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/05-icon.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/06-photography.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/07-incorrect-usage.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/08-stationery.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/10-label.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/11-shopping-bag.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/faiza/12-thanks.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://wasb.studio/work/greazy/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/greazy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/greazy/"/>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/front-0.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/front-1.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/front-2.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/front-3.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/front-4.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/plan-1.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/plan-4.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/in-1.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/in-2.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/in-3.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/in-4.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/menu.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/greazy/greazy-logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/greazy/icon.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/greazy/pattern.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/greazy/hoodie-back.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/greazy/hoodie-front.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/greazy/photo-2026-04-17-21-49-40.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/greazy/photo-2026-06-28-17-54-40.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/greazy/photo-2026-04-20-03-49-30.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/greazy/word.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://wasb.studio/en/work/greazy/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/greazy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/greazy/"/>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/front-0.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/front-1.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/front-2.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/front-3.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/front-4.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/plan-1.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/plan-4.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/in-1.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/in-2.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/in-3.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/in-4.webp</image:loc></image:image>
-    <image:image><image:loc>https://wasb.studio/assets/greazy/menu.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/greazy/greazy-logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/greazy/icon.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/greazy/pattern.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/greazy/hoodie-back.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/greazy/hoodie-front.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/greazy/photo-2026-04-17-21-49-40.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/greazy/photo-2026-06-28-17-54-40.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/greazy/photo-2026-04-20-03-49-30.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/greazy/word.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://wasb.studio/work/darsas/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/darsas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/darsas/"/>
+    <image:image><image:loc>https://wasb.studio/assets/darsas/ps-spread-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/darsas/ps-covers.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/darsas/ps-closed-stack.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/darsas/ps-spread-about.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/darsas/ps-page-flip.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/darsas/ps-rolled-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/darsas/ps-spread-services.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://wasb.studio/en/work/darsas/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/darsas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/darsas/"/>
+    <image:image><image:loc>https://wasb.studio/assets/darsas/ps-spread-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/darsas/ps-covers.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/darsas/ps-closed-stack.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/darsas/ps-spread-about.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/darsas/ps-page-flip.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/darsas/ps-rolled-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/darsas/ps-spread-services.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://wasb.studio/work/fzt/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/fzt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/fzt/"/>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/03-logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/01-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/02-symbol.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/04-clear-space.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/05-mono.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/06-colour-backgrounds.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/07-icon.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/08-misuse.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/09-colours.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/10-typography.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/11-pattern.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/12-letterhead.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/13-business-card.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/14-thanks.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://wasb.studio/en/work/fzt/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wasb.studio/work/fzt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wasb.studio/en/work/fzt/"/>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/03-logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/01-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/02-symbol.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/04-clear-space.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/05-mono.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/06-colour-backgrounds.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/07-icon.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/08-misuse.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/09-colours.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/10-typography.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/11-pattern.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/12-letterhead.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/13-business-card.webp</image:loc></image:image>
+    <image:image><image:loc>https://wasb.studio/assets/fzt/14-thanks.webp</image:loc></image:image>
   </url>
 </urlset>
