@@ -125,7 +125,7 @@ const SERVICES = SV.map(s => ({ ar: s.name.ar, en: s.name.en, dAr: s.about.ar, d
 const org = {
   '@type': 'ProfessionalService', '@id': SITE + '#studio', name: 'وثب استوديو', alternateName: ['WASB Studio', 'وثب', 'WASB'],
   description: 'استوديو تصميم وهوية بصرية في الرياض للشركات الناشئة والمتوسطة في السعودية: تصميم شعار وهوية بصرية، تطوير الهوية، بروفايل شركات وبروشورات، ومواقع إلكترونية.',
-  url: SITE, logo: SITE + 'assets/wasb/symbol.svg', image: SITE + 'assets/share-ar.jpg',
+  url: SITE, logo: SITE + 'assets/wasb/symbol.svg', image: SITE + 'assets/share-wasb.jpg',
   telephone: (C.phones || []).map(intl), email: C.email || undefined,
   address: { '@type': 'PostalAddress', streetAddress: 'حي الفلاح', addressLocality: 'الرياض', addressCountry: 'SA' },
   areaServed: { '@type': 'Country', name: 'Saudi Arabia' },
@@ -200,7 +200,8 @@ en = meta(en, 'property', 'og:locale:alternate', 'ar_SA');
 en = meta(en, 'property', 'og:url', SITE + 'en/');
 en = meta(en, 'property', 'og:image:alt', 'WASB Studio, the design and brand identity studio of Blue Network');
 en = meta(en, 'name', 'twitter:description', EN_DESC);
-en = en.split(SITE + 'assets/share-ar.jpg').join(SITE + 'assets/share-en.jpg');
+en = meta(en, 'name', 'twitter:title', 'وثب استوديو | WASB Studio');
+en = en.split(SITE + 'assets/share-wasb.jpg').join(SITE + 'assets/share-en.jpg');
 en = en.replace('<link rel="canonical" href="https://wasb.studio/">', '<link rel="canonical" href="https://wasb.studio/en/">');
 en = en.replace(/(<([a-z0-9]+)\b[^>]*\sdata-i18n="([^"]+)"[^>]*>)([^<]*)(<\/\2>)/g, (m, open, tag, key, text, close) => open + esc(t(key, 'en')) + close);
 en = en.replace(/(\sdata-i18n-label="([^"]+)"\s+aria-label=")[^"]*"/g, (m, a, key) => a + esc(t(key, 'en')) + '"');
