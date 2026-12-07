@@ -142,8 +142,8 @@ html[dir="ltr"] .trio__spin { rotate: 90deg; }
 .hero__slogan { font-family: var(--display); font-weight: 800; font-size: clamp(.81rem, 1.29vw, 1.32rem); line-height: 1.45; text-wrap: balance; }
 html[lang="en"] .hero__slogan { font-weight: 700; line-height: 1.15; letter-spacing: -.02em; }
 /* three rows: the outer two in grey, the middle one white and a step larger; they come in one after another, once */
-.sl__l { display: block; color: #8A8A8A; font-weight: 300; }   /* a solid grey: a see-through one shows seams where the Arabic letters join */
-.sl__big { color: var(--fg); font-weight: 500; font-size: 1.4em; line-height: 1.4; white-space: nowrap; }
+.sl__l { display: block; color: #8A8A8A; font-weight: 500; }   /* a solid grey: a see-through one shows seams where the Arabic letters join */
+.sl__big { color: var(--fg); font-weight: 600; font-size: 1.4em; line-height: 1.4; white-space: nowrap; }
 html[lang="en"] .sl__big { font-size: 1.3em; line-height: 1.1; }
 html[lang="ar"] .sl__l { line-height: 1.75; }        /* Arabic rows need more room: hamza and dots reach above and below */
 html[lang="ar"] .sl__big { line-height: 1.6; }
