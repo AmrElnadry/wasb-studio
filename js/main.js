@@ -75,6 +75,7 @@
     await sleep(60);
     box.classList.add('is-on');
     await sleep(380);
+    setTimeout(() => intro.classList.add('skip-off'), Math.max(0, ready.length * 95 - 250));   // the hint goes a beat before the red grows
     for (let k = 0; k < ready.length && !skipped; k++) {
       ready.forEach((im, j) => im.classList.toggle('is-on', j === k));
       await sleep(95);
